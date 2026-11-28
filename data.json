@@ -6,9 +6,9 @@
     "dashboard_title": "수익화 대시보드"
   },
   "meta": {
-    "updated_at": "2026-11-28",
-    "updated_label": "2026년 11월 28일 기준",
-    "note": "이 파일(data.json)만 수정해서 올리면 대시보드에 그대로 반영됩니다. 수치는 조회 시점 기준이며, 로그인·인증이 막힌 플랫폼은 미확인으로 표기합니다."
+    "updated_at": "2026-11-29",
+    "updated_label": "2026년 11월 29일 기준",
+    "note": "이 파일(data.json)만 수정해서 올리면 대시보드에 그대로 반영됩니다. 수치는 조회 시점(2026-11-29 07:30) 기준이며, 로그인·인증이 막힌 플랫폼은 미확인으로 표기합니다."
   },
   "kpis": [
     {
@@ -16,7 +16,7 @@
       "label": "발행한 콘텐츠",
       "value": "13",
       "unit": "건",
-      "sub": "블로그 3 · 스레드 4 · 숏폼 6 (오늘 +6건)",
+      "sub": "블로그 3 · 스레드 4 · 숏폼 6 (오늘 신규 0건)",
       "tone": "gold"
     },
     {
@@ -24,7 +24,7 @@
       "label": "쿠팡 파트너스 90일 실적",
       "value": "56,710",
       "unit": "원",
-      "sub": "목표 150,000원 · 달성 37.8% (11-28 조회)",
+      "sub": "목표 150,000원 · 달성 37.8% (11-28 데이터)",
       "tone": "amber"
     },
     {
@@ -32,7 +32,7 @@
       "label": "최종 승인까지 남은 금액",
       "value": "93,290",
       "unit": "원",
-      "sub": "150,000원 − 56,710원",
+      "sub": "150,000원 − 56,710원 · 11-30부터 102,190원",
       "tone": "plain"
     },
     {
@@ -40,35 +40,35 @@
       "label": "누적 수익",
       "value": "1,702",
       "unit": "원",
-      "sub": "최근 89일 확정 · 이번 달 357원",
+      "sub": "최근 90일 확정 · 이번 달 357원",
       "tone": "plain"
     },
     {
       "id": "channel_views",
-      "label": "공개 채널 조회 (1탄 7건)",
-      "value": "121",
+      "label": "공개 채널 누적 조회 (13건)",
+      "value": "480",
       "unit": "회",
-      "sub": "쇼츠 24 · 틱톡 68 · 블로그 17 · 스레드 12 · 2탄 6건은 집계 전",
+      "sub": "숏폼 435(쇼츠 160·틱톡 151·릴스 124) · 블로그 22 · 스레드 23",
       "tone": "gold"
     }
   ],
   "coupang": {
-    "label": "쿠팡 파트너스 · 최근 89일(08.31~11.27) · 11-28 조회",
+    "label": "쿠팡 파트너스 · 최근 90일(08.31~11.28) / 30일(10.30~11.28) · 11-29 조회",
     "current": 56710,
     "target": 150000,
     "percent": 37.8,
     "currency": "원",
     "rows": [
       {
-        "label": "최근 89일 (08.31~11.27)",
+        "label": "최근 90일 (08.31~11.28)",
         "value": "클릭 12 · 구매 3건 · 56,710원"
       },
       {
-        "label": "최근 89일 수익",
+        "label": "최근 90일 수익",
         "value": "1,702원 · 전환율 25.0%"
       },
       {
-        "label": "최근 30일 (10.29~11.27)",
+        "label": "최근 30일 (10.30~11.28)",
         "value": "클릭 7 · 구매 1건 · 11,900원"
       },
       {
@@ -76,8 +76,12 @@
         "value": "357원 · 전환율 14.29%"
       },
       {
-        "label": "11-27 하루",
-        "value": "클릭 6 · 구매 0 · 0원"
+        "label": "11-28 하루",
+        "value": "클릭 0 · 구매 0 · 0원"
+      },
+      {
+        "label": "90일 창 경계",
+        "value": "08.31 구매 8,900원 제외 시 47,810원 (11-30부터)"
       },
       {
         "label": "목표 금액",
@@ -85,7 +89,7 @@
       },
       {
         "label": "남은 금액",
-        "value": "93,290원"
+        "value": "93,290원 → 11-30부터 102,190원"
       }
     ]
   },
@@ -93,13 +97,13 @@
     {
       "name": "쿠팡 파트너스",
       "state": "가동 중",
-      "detail": "89일 클릭 12·구매 3·56,710원 / 목표 150,000원 · 30일 클릭 7·구매 1·357원 (11-28 조회)",
+      "detail": "90일 클릭 12·구매 3·56,710원 / 목표 150,000원 · 30일 클릭 7·구매 1·357원 · 11-28 신규 0 (11-29 조회)",
       "state_key": "active"
     },
     {
       "name": "네이버 쇼핑 커넥트",
       "state": "개설 완료",
-      "detail": "최근 30일 클릭 20 · 상품주문 0건 · 수익 0원 (11-27 기준)",
+      "detail": "최근 30일 클릭 32 · 상품주문 0건 · 수익 0원 (11-28 기준) · 11-28 하루 클릭 12",
       "state_key": "ready"
     },
     {
@@ -111,31 +115,31 @@
     {
       "name": "유튜브 쇼츠",
       "state": "운영 중",
-      "detail": "2편 · 1편 조회 24 · 2편 집계 전",
+      "detail": "2편 · 조회 25 / 135 · 좋아요 0 · 댓글 1씩",
       "state_key": "ready"
     },
     {
       "name": "인스타그램 릴스",
       "state": "운영 중",
-      "detail": "2편 · 1편 좋아요 0 · 댓글 1 · 2편 집계 전",
+      "detail": "2편 · 조회 36 / 88 · 좋아요 0 · 댓글 1씩 (프로페셔널 대시보드 기준)",
       "state_key": "ready"
     },
     {
       "name": "스레드",
       "state": "운영 중",
-      "detail": "4편 · 1편 조회 7 / 5 · 2탄 집계 전",
+      "detail": "4편 · 조회 8 / 5 / 1 / 9 · 좋아요 0 · 답글은 전부 이어쓰기",
       "state_key": "ready"
     },
     {
       "name": "틱톡",
       "state": "운영 중",
-      "detail": "2편 · 1편 조회 68 · 좋아요 1 · 댓글 0 · 2편 집계 전",
+      "detail": "2편 · 조회 71 / 80 · 좋아요 1 / 0 · 댓글 0",
       "state_key": "ready"
     },
     {
       "name": "네이버 블로그",
       "state": "운영 중",
-      "detail": "3편 · 1탄 조회 5 / 12 · 2탄 집계 전",
+      "detail": "3편 · 조회 5 / 15 / 2 · 댓글 0 / 0 / 1",
       "state_key": "ready"
     }
   ],
@@ -169,7 +173,7 @@
       "id": "blog-2",
       "platform": "네이버 블로그",
       "platform_key": "blog",
-      "kind": "블로그 · 조회 12 · 댓글 0",
+      "kind": "블로그 · 조회 15 · 댓글 0",
       "title": "보습로션 비교",
       "url": "https://blog.naver.com/beat1it/224494808961"
     },
@@ -177,7 +181,7 @@
       "id": "blog-3",
       "platform": "네이버 블로그",
       "platform_key": "blog",
-      "kind": "블로그 · 오늘 발행",
+      "kind": "블로그 · 조회 2 · 댓글 1",
       "title": "욕실 온풍기 비교",
       "url": "https://blog.naver.com/beat1it/224495882125"
     },
@@ -185,7 +189,7 @@
       "id": "threads-1",
       "platform": "스레드",
       "platform_key": "threads",
-      "kind": "스레드 · 조회 7 · 좋아요 0",
+      "kind": "스레드 · 조회 8 · 좋아요 0",
       "title": "가열식 가습기",
       "url": "https://www.threads.com/@kkulpicklog/post/DgPN2oLnx8j"
     },
@@ -201,7 +205,7 @@
       "id": "threads-3",
       "platform": "스레드",
       "platform_key": "threads",
-      "kind": "스레드 · 오늘 게시",
+      "kind": "스레드 · 조회 1 · 좋아요 0",
       "title": "욕실 온풍기 기준·가격",
       "url": "https://www.threads.com/@kkulpicklog/post/DgRgyLrn0v8"
     },
@@ -209,7 +213,7 @@
       "id": "threads-4",
       "platform": "스레드",
       "platform_key": "threads",
-      "kind": "스레드 · 오늘 게시",
+      "kind": "스레드 · 조회 9 · 좋아요 0",
       "title": "욕실 온풍기 40분·가구원 전기요금",
       "url": "https://www.threads.com/@kkulpicklog/post/DgRhHaAHyTC"
     },
@@ -217,7 +221,7 @@
       "id": "shorts-1",
       "platform": "유튜브 쇼츠",
       "platform_key": "youtube",
-      "kind": "숏폼 · 조회 24 · 댓글 1",
+      "kind": "숏폼 · 조회 25 · 좋아요 0 · 댓글 1",
       "title": "쇼츠 ①",
       "url": "https://youtube.com/shorts/Ggiqw7aAhE4"
     },
@@ -225,7 +229,7 @@
       "id": "shorts-2",
       "platform": "유튜브 쇼츠",
       "platform_key": "youtube",
-      "kind": "숏폼 · 오늘 업로드",
+      "kind": "숏폼 · 조회 135 · 좋아요 0 · 댓글 1",
       "title": "쇼츠 ② 욕실 온풍기",
       "url": "https://youtube.com/shorts/VcWFSjK7_G0"
     },
@@ -233,7 +237,7 @@
       "id": "reels-1",
       "platform": "인스타그램 릴스",
       "platform_key": "instagram",
-      "kind": "숏폼 · 좋아요 0 · 댓글 1",
+      "kind": "숏폼 · 조회 36 · 좋아요 0 · 댓글 1",
       "title": "릴스 ①",
       "url": "https://www.instagram.com/reel/DgPPiLQzJyU/"
     },
@@ -241,7 +245,7 @@
       "id": "reels-2",
       "platform": "인스타그램 릴스",
       "platform_key": "instagram",
-      "kind": "숏폼 · 오늘 업로드",
+      "kind": "숏폼 · 조회 88 · 좋아요 0 · 댓글 1",
       "title": "릴스 ② 욕실 온풍기",
       "url": "https://www.instagram.com/reels/DgRh6lJzm9A/"
     },
@@ -249,7 +253,7 @@
       "id": "tiktok-1",
       "platform": "틱톡",
       "platform_key": "tiktok",
-      "kind": "숏폼 · 조회 68 · 좋아요 1 · 댓글 0",
+      "kind": "숏폼 · 조회 71 · 좋아요 1 · 댓글 0",
       "title": "틱톡 ①",
       "url": "https://www.tiktok.com/@kkulpicklog/video/7712765628578286854"
     },
@@ -257,7 +261,7 @@
       "id": "tiktok-2",
       "platform": "틱톡",
       "platform_key": "tiktok",
-      "kind": "숏폼 · 오늘 업로드",
+      "kind": "숏폼 · 조회 80 · 좋아요 0 · 댓글 0",
       "title": "틱톡 ② 욕실 온풍기",
       "url": "https://www.tiktok.com/@kkulpicklog/video/7713094932352896277"
     }
@@ -420,7 +424,7 @@
     {
       "id": "coupang-verify",
       "task": "쿠팡 파트너스 본인인증",
-      "detail": "기한 2026-12-06 (8일 남음)",
+      "detail": "기한 2026-12-06 (7일 남음)",
       "urgent": true
     },
     {
