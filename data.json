@@ -8,15 +8,15 @@
   "meta": {
     "updated_at": "2026-11-29",
     "updated_label": "2026년 11월 29일 기준",
-    "note": "이 파일(data.json)만 수정해서 올리면 대시보드에 그대로 반영됩니다. 수치는 조회 시점(2026-11-29 07:30) 기준이며, 로그인·인증이 막힌 플랫폼은 미확인으로 표기합니다."
+    "note": "이 파일(data.json)만 수정해서 올리면 대시보드에 그대로 반영됩니다. 수치는 조회 시점(2026-11-29 07:30) 기준이고, 3탄 4건(13:40~13:47 게시)은 아직 조회 집계 전입니다. 로그인·인증이 막힌 플랫폼은 미확인으로 표기합니다."
   },
   "kpis": [
     {
       "id": "contents",
       "label": "발행한 콘텐츠",
-      "value": "13",
+      "value": "17",
       "unit": "건",
-      "sub": "블로그 3 · 스레드 4 · 숏폼 6 (오늘 신규 0건)",
+      "sub": "블로그 3 · 스레드 5 · 숏폼 9 (오늘 신규 4건)",
       "tone": "gold"
     },
     {
@@ -45,10 +45,10 @@
     },
     {
       "id": "channel_views",
-      "label": "공개 채널 누적 조회 (13건)",
+      "label": "공개 채널 누적 조회 (2탄까지 13건)",
       "value": "480",
       "unit": "회",
-      "sub": "숏폼 435(쇼츠 160·틱톡 151·릴스 124) · 블로그 22 · 스레드 23",
+      "sub": "숏폼 435(쇼츠 160·틱톡 151·릴스 124) · 블로그 22 · 스레드 23 · 3탄 4건 집계 전",
       "tone": "gold"
     }
   ],
@@ -115,25 +115,25 @@
     {
       "name": "유튜브 쇼츠",
       "state": "운영 중",
-      "detail": "2편 · 조회 25 / 135 · 좋아요 0 · 댓글 1씩",
+      "detail": "3편 · 조회 25 / 135 · 좋아요 0 · 댓글 1씩 · 3편 집계 전",
       "state_key": "ready"
     },
     {
       "name": "인스타그램 릴스",
       "state": "운영 중",
-      "detail": "2편 · 조회 36 / 88 · 좋아요 0 · 댓글 1씩 (프로페셔널 대시보드 기준)",
+      "detail": "3편 · 조회 36 / 88 · 좋아요 0 · 댓글 1씩 · 3편 집계 전 (프로페셔널 대시보드 기준)",
       "state_key": "ready"
     },
     {
       "name": "스레드",
       "state": "운영 중",
-      "detail": "4편 · 조회 8 / 5 / 1 / 9 · 좋아요 0 · 답글은 전부 이어쓰기",
+      "detail": "5편 · 조회 8 / 5 / 1 / 9 · 좋아요 0 · 답글은 전부 이어쓰기 · 3탄 집계 전",
       "state_key": "ready"
     },
     {
       "name": "틱톡",
       "state": "운영 중",
-      "detail": "2편 · 조회 71 / 80 · 좋아요 1 / 0 · 댓글 0",
+      "detail": "3편 · 조회 71 / 80 · 좋아요 1 / 0 · 댓글 0 · 3편 집계 전(첫 댓글 캡차로 미등록)",
       "state_key": "ready"
     },
     {
@@ -151,12 +151,12 @@
     },
     {
       "label": "스레드",
-      "value": 4,
+      "value": 5,
       "color": "#B47BFF"
     },
     {
       "label": "숏폼 (쇼츠·릴스·틱톡)",
-      "value": 6,
+      "value": 9,
       "color": "#E8B33C"
     }
   ],
@@ -218,6 +218,14 @@
       "url": "https://www.threads.com/@kkulpicklog/post/DgRhHaAHyTC"
     },
     {
+      "id": "threads-5",
+      "platform": "스레드",
+      "platform_key": "threads",
+      "kind": "스레드 · 오늘 게시(집계 전)",
+      "title": "택배·배달 현관 매트",
+      "url": "https://www.threads.com/@kkulpicklog/post/DgUAPqRn24u"
+    },
+    {
       "id": "shorts-1",
       "platform": "유튜브 쇼츠",
       "platform_key": "youtube",
@@ -232,6 +240,14 @@
       "kind": "숏폼 · 조회 135 · 좋아요 0 · 댓글 1",
       "title": "쇼츠 ② 욕실 온풍기",
       "url": "https://youtube.com/shorts/VcWFSjK7_G0"
+    },
+    {
+      "id": "shorts-3",
+      "platform": "유튜브 쇼츠",
+      "platform_key": "youtube",
+      "kind": "숏폼 · 오늘 업로드(집계 전)",
+      "title": "쇼츠 ③ 택배·배달 현관 매트",
+      "url": "https://youtube.com/shorts/THLWJrGJRxE"
     },
     {
       "id": "reels-1",
@@ -250,6 +266,14 @@
       "url": "https://www.instagram.com/reels/DgRh6lJzm9A/"
     },
     {
+      "id": "reels-3",
+      "platform": "인스타그램 릴스",
+      "platform_key": "instagram",
+      "kind": "숏폼 · 오늘 업로드(집계 전)",
+      "title": "릴스 ③ 택배·배달 현관 매트",
+      "url": "https://www.instagram.com/reel/DgT_efbT0XC/"
+    },
+    {
       "id": "tiktok-1",
       "platform": "틱톡",
       "platform_key": "tiktok",
@@ -264,6 +288,14 @@
       "kind": "숏폼 · 조회 80 · 좋아요 0 · 댓글 0",
       "title": "틱톡 ② 욕실 온풍기",
       "url": "https://www.tiktok.com/@kkulpicklog/video/7713094932352896277"
+    },
+    {
+      "id": "tiktok-3",
+      "platform": "틱톡",
+      "platform_key": "tiktok",
+      "kind": "숏폼 · 오늘 업로드(집계 전)",
+      "title": "틱톡 ③ 택배·배달 현관 매트",
+      "url": "https://www.tiktok.com/@kkulpicklog/video/7713449536353586452"
     }
   ],
   "affiliates": [
@@ -386,6 +418,30 @@
       "platform_key": "coupang",
       "commission": 3,
       "url": "https://link.coupang.com/a/i1wetsacYC"
+    },
+    {
+      "product": "어나더플래그 택배·배달 현관 코일매트 30×50(S)",
+      "category": "현관 매트",
+      "platform": "쿠팡",
+      "platform_key": "coupang",
+      "commission": 3,
+      "url": "https://link.coupang.com/a/i3ninhA8cu"
+    },
+    {
+      "product": "어나더플래그 택배·배달 현관 코일매트 60×90(L)",
+      "category": "현관 매트",
+      "platform": "쿠팡",
+      "platform_key": "coupang",
+      "commission": 3,
+      "url": "https://link.coupang.com/a/i3njGDE5AW"
+    },
+    {
+      "product": "월드그린 택배 놓는 곳 매트(초록) 40×30",
+      "category": "현관 매트",
+      "platform": "네이버",
+      "platform_key": "naver",
+      "commission": 5,
+      "url": "https://naver.me/574zhGDl"
     }
   ],
   "channels": [
@@ -436,7 +492,7 @@
     {
       "id": "tiktok-comment",
       "task": "틱톡 첫 댓글에 제휴 링크 수동 추가",
-      "detail": "1편·2편 모두 댓글 0 — 앱에서 붙여넣기",
+      "detail": "1~3편 모두 댓글 0 — 앱에서 붙여넣기 (3편 문구: downloads/kkulpicklog-shorts-03-tiktok-comment.txt)",
       "urgent": false
     },
     {
