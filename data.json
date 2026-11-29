@@ -8,15 +8,15 @@
   "meta": {
     "updated_at": "2026-11-29",
     "updated_label": "2026년 11월 29일 기준",
-    "note": "이 파일(data.json)만 수정해서 올리면 대시보드에 그대로 반영됩니다. 수치는 조회 시점(2026-11-29 07:30) 기준이고, 3탄 4건(13:40~13:47 게시)은 아직 조회 집계 전입니다. 로그인·인증이 막힌 플랫폼은 미확인으로 표기합니다."
+    "note": "이 파일(data.json)만 수정해서 올리면 대시보드에 그대로 반영됩니다. 수치는 조회 시점(2026-11-29 07:30) 기준이고, 3탄 4건(13:40~13:47 게시)과 4·5·6탄 12건(22:0x~22:25 게시)은 아직 조회 집계 전입니다. 로그인·인증이 막힌 플랫폼은 미확인으로 표기합니다."
   },
   "kpis": [
     {
       "id": "contents",
       "label": "발행한 콘텐츠",
-      "value": "17",
+      "value": "29",
       "unit": "건",
-      "sub": "블로그 3 · 스레드 5 · 숏폼 9 (오늘 신규 4건)",
+      "sub": "블로그 3 · 스레드 8 · 숏폼 18 (오늘 신규 16건)",
       "tone": "gold"
     },
     {
@@ -45,10 +45,10 @@
     },
     {
       "id": "channel_views",
-      "label": "공개 채널 누적 조회 (2탄까지 13건)",
+      "label": "공개 채널 누적 조회 (집계 13건)",
       "value": "480",
       "unit": "회",
-      "sub": "숏폼 435(쇼츠 160·틱톡 151·릴스 124) · 블로그 22 · 스레드 23 · 3탄 4건 집계 전",
+      "sub": "숏폼 435(쇼츠 160·틱톡 151·릴스 124) · 블로그 22 · 스레드 23 · 3~6탄 16건 집계 전",
       "tone": "gold"
     }
   ],
@@ -115,25 +115,25 @@
     {
       "name": "유튜브 쇼츠",
       "state": "운영 중",
-      "detail": "3편 · 조회 25 / 135 · 좋아요 0 · 댓글 1씩 · 3편 집계 전",
+      "detail": "6편 · 조회 25 / 135 · 좋아요 0 · 댓글 1씩 · 3~6탄 4편 집계 전",
       "state_key": "ready"
     },
     {
       "name": "인스타그램 릴스",
       "state": "운영 중",
-      "detail": "3편 · 조회 36 / 88 · 좋아요 0 · 댓글 1씩 · 3편 집계 전 (프로페셔널 대시보드 기준)",
+      "detail": "6편 · 조회 36 / 88 · 좋아요 0 · 댓글 1씩 · 3~6탄 4편 집계 전 (프로페셔널 대시보드 기준)",
       "state_key": "ready"
     },
     {
       "name": "스레드",
       "state": "운영 중",
-      "detail": "5편 · 조회 8 / 5 / 1 / 9 · 좋아요 0 · 답글은 전부 이어쓰기 · 3탄 집계 전",
+      "detail": "8편 · 조회 8 / 5 / 1 / 9 · 좋아요 0 · 답글은 전부 이어쓰기 · 3~6탄 4편 집계 전",
       "state_key": "ready"
     },
     {
       "name": "틱톡",
       "state": "운영 중",
-      "detail": "3편 · 조회 71 / 80 · 좋아요 1 / 0 · 댓글 0 · 3편 집계 전(첫 댓글 캡차로 미등록)",
+      "detail": "6편 · 조회 71 / 80 · 좋아요 1 / 0 · 1~6탄 첫 댓글 2단 등록 완료 · 3~6탄 4편 집계 전",
       "state_key": "ready"
     },
     {
@@ -151,12 +151,12 @@
     },
     {
       "label": "스레드",
-      "value": 5,
+      "value": 8,
       "color": "#B47BFF"
     },
     {
       "label": "숏폼 (쇼츠·릴스·틱톡)",
-      "value": 9,
+      "value": 18,
       "color": "#E8B33C"
     }
   ],
@@ -226,6 +226,30 @@
       "url": "https://www.threads.com/@kkulpicklog/post/DgUAPqRn24u"
     },
     {
+      "id": "threads-6",
+      "platform": "스레드",
+      "platform_key": "threads",
+      "kind": "스레드 · 오늘 게시(집계 전)",
+      "title": "신발 건조기",
+      "url": "https://www.threads.com/@kkulpicklog/post/DgU7IhUnyi8"
+    },
+    {
+      "id": "threads-7",
+      "platform": "스레드",
+      "platform_key": "threads",
+      "kind": "스레드 · 오늘 게시(집계 전)",
+      "title": "우주 무드등",
+      "url": "https://www.threads.com/@kkulpicklog/post/DgU7RpRn7SQ"
+    },
+    {
+      "id": "threads-8",
+      "platform": "스레드",
+      "platform_key": "threads",
+      "kind": "스레드 · 오늘 게시(집계 전)",
+      "title": "5면 발난로",
+      "url": "https://www.threads.com/@kkulpicklog/post/DgU7b_En1e4"
+    },
+    {
       "id": "shorts-1",
       "platform": "유튜브 쇼츠",
       "platform_key": "youtube",
@@ -248,6 +272,30 @@
       "kind": "숏폼 · 오늘 업로드(집계 전)",
       "title": "쇼츠 ③ 택배·배달 현관 매트",
       "url": "https://youtube.com/shorts/THLWJrGJRxE"
+    },
+    {
+      "id": "shorts-4",
+      "platform": "유튜브 쇼츠",
+      "platform_key": "youtube",
+      "kind": "숏폼 · 오늘 업로드(집계 전)",
+      "title": "쇼츠 ④ 신발 건조기",
+      "url": "https://youtube.com/shorts/LN36xRK42_8"
+    },
+    {
+      "id": "shorts-5",
+      "platform": "유튜브 쇼츠",
+      "platform_key": "youtube",
+      "kind": "숏폼 · 오늘 업로드(집계 전)",
+      "title": "쇼츠 ⑤ 우주 무드등",
+      "url": "https://youtube.com/shorts/0s6Z4-9mq-k"
+    },
+    {
+      "id": "shorts-6",
+      "platform": "유튜브 쇼츠",
+      "platform_key": "youtube",
+      "kind": "숏폼 · 오늘 업로드(집계 전)",
+      "title": "쇼츠 ⑥ 5면 발난로",
+      "url": "https://youtube.com/shorts/pnTQwHssQ9I"
     },
     {
       "id": "reels-1",
@@ -274,6 +322,30 @@
       "url": "https://www.instagram.com/reel/DgT_efbT0XC/"
     },
     {
+      "id": "reels-4",
+      "platform": "인스타그램 릴스",
+      "platform_key": "instagram",
+      "kind": "숏폼 · 오늘 업로드(집계 전)",
+      "title": "릴스 ④ 신발 건조기",
+      "url": "https://www.instagram.com/reel/DgU45Q5zbm0/"
+    },
+    {
+      "id": "reels-5",
+      "platform": "인스타그램 릴스",
+      "platform_key": "instagram",
+      "kind": "숏폼 · 오늘 업로드(집계 전)",
+      "title": "릴스 ⑤ 우주 무드등",
+      "url": "https://www.instagram.com/reel/DgU5Qt9TF8V/"
+    },
+    {
+      "id": "reels-6",
+      "platform": "인스타그램 릴스",
+      "platform_key": "instagram",
+      "kind": "숏폼 · 오늘 업로드(집계 전)",
+      "title": "릴스 ⑥ 5면 발난로",
+      "url": "https://www.instagram.com/reel/DgU5ln0Tjmn/"
+    },
+    {
       "id": "tiktok-1",
       "platform": "틱톡",
       "platform_key": "tiktok",
@@ -296,6 +368,30 @@
       "kind": "숏폼 · 오늘 업로드(집계 전)",
       "title": "틱톡 ③ 택배·배달 현관 매트",
       "url": "https://www.tiktok.com/@kkulpicklog/video/7713449536353586452"
+    },
+    {
+      "id": "tiktok-4",
+      "platform": "틱톡",
+      "platform_key": "tiktok",
+      "kind": "숏폼 · 오늘 업로드(집계 전)",
+      "title": "틱톡 ④ 신발 건조기",
+      "url": "https://www.tiktok.com/@kkulpicklog/video/7713580161668664597"
+    },
+    {
+      "id": "tiktok-5",
+      "platform": "틱톡",
+      "platform_key": "tiktok",
+      "kind": "숏폼 · 오늘 업로드(집계 전)",
+      "title": "틱톡 ⑤ 우주 무드등",
+      "url": "https://www.tiktok.com/@kkulpicklog/video/7713580754189470997"
+    },
+    {
+      "id": "tiktok-6",
+      "platform": "틱톡",
+      "platform_key": "tiktok",
+      "kind": "숏폼 · 오늘 업로드(집계 전)",
+      "title": "틱톡 ⑥ 5면 발난로",
+      "url": "https://www.tiktok.com/@kkulpicklog/video/7713581118074703124"
     }
   ],
   "affiliates": [
@@ -442,6 +538,30 @@
       "platform_key": "naver",
       "commission": 5,
       "url": "https://naver.me/574zhGDl"
+    },
+    {
+      "product": "보아르 슈즈쏙 신발 건조기 VET-127WH",
+      "category": "신발 건조",
+      "platform": "쿠팡",
+      "platform_key": "coupang",
+      "commission": 3,
+      "url": "https://link.coupang.com/a/i4Cbq45DFs"
+    },
+    {
+      "product": "아이리버 우주 무드등 4K ISV-100",
+      "category": "무드등",
+      "platform": "쿠팡",
+      "platform_key": "coupang",
+      "commission": 3,
+      "url": "https://link.coupang.com/a/i4CuYxxKuG"
+    },
+    {
+      "product": "야쿠다 접이식 5면 발난로 MT-PH-003",
+      "category": "발난로",
+      "platform": "쿠팡",
+      "platform_key": "coupang",
+      "commission": 3,
+      "url": "https://link.coupang.com/a/i4CKwOAPbU"
     }
   ],
   "channels": [
@@ -487,12 +607,6 @@
       "id": "youtube-verify",
       "task": "유튜브 채널 6초 영상 인증",
       "detail": "외부 링크 · 댓글 고정 활성화",
-      "urgent": false
-    },
-    {
-      "id": "tiktok-comment",
-      "task": "틱톡 첫 댓글에 제휴 링크 수동 추가",
-      "detail": "1~3편 모두 댓글 0 — 앱에서 붙여넣기 (3편은 전달한 2단 문구 사용)",
       "urgent": false
     },
     {
