@@ -492,7 +492,7 @@
     {
       "id": "tiktok-comment",
       "task": "틱톡 첫 댓글에 제휴 링크 수동 추가",
-      "detail": "1~3편 모두 댓글 0 — 앱에서 붙여넣기 (3편 문구: downloads/kkulpicklog-shorts-03-tiktok-comment.txt)",
+      "detail": "1~3편 모두 댓글 0 — 앱에서 붙여넣기 (3편은 전달한 2단 문구 사용)",
       "urgent": false
     },
     {
