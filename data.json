@@ -6,9 +6,9 @@
     "dashboard_title": "수익화 대시보드"
   },
   "meta": {
-    "updated_at": "2026-12-01",
-    "updated_label": "2026년 12월 1일 기준",
-    "note": "이 파일(data.json)만 수정해서 올리면 대시보드에 그대로 반영됩니다. 2026-12-01 오전 갱신: 인스타그램 새 계정 @kkulpick.log 개설(이전 @kkulpicklog는 11-30 영구 비활성화·재검토 불가) 후 릴스 7~13탄 7편을 캡션·제휴 첫 댓글까지 업로드. 콘텐츠 55건. 유튜브 12·13탄 댓글은 6초 영상 인증 전이라 링크 클릭·댓글 고정이 막혀 있고, 인스타도 웹에서 프로필 링크·댓글 고정이 안 되어 폰 앱에서 해야 함. 쿠팡 파트너스 90일 수치는 11-30 16시 반영분까지(09.03~11.30). 토스 쉐어링크는 로그인이 필요해 미확인."
+    "updated_at": "2026-12-02",
+    "updated_label": "2026년 12월 2일 기준",
+    "note": "이 파일(data.json)만 수정해서 올리면 대시보드에 그대로 반영됩니다. 2026-12-02 오전 갱신: 신규 발행 0건(콘텐츠 55건 그대로). 유튜브 13편 조회 약 2,700회(12탄 251·13탄 8), 틱톡 13편 합 1,273회, 스레드 최근 30일 67회, 블로그 누적 29회(12-01~02 신규 조회 0). 인스타 릴스 7편은 개인 계정이라 웹에서 조회수가 표시되지 않아(프로페셔널 대시보드 없음) 미확인으로 둡니다. 쿠팡 파트너스 30일(11.02~12.01) 클릭 19·구매 0건, 90일 구간은 날짜 선택기 오류로 12-02 재조회 실패해 12-01 조회값(클릭 14·구매 1·11,900원·수익 357원)을 표시. 네이버 쇼핑 커넥트 클릭 32·주문 0(변동 없음). 토스 쉐어링크는 로그인이 풀려 미확인."
   },
   "kpis": [
     {
@@ -16,7 +16,7 @@
       "label": "발행한 콘텐츠",
       "value": "55",
       "unit": "건",
-      "sub": "블로그 4 · 스레드 12 · 숏폼 39 (12-01 신규 13건 · 인스타 새 계정 릴스 7편 포함)",
+      "sub": "블로그 4 · 스레드 12 · 숏폼 39 (12-02 신규 0건 · 인스타 릴스 7편 포함)",
       "tone": "gold"
     },
     {
@@ -24,7 +24,7 @@
       "label": "쿠팡 파트너스 90일 실적",
       "value": "11,900",
       "unit": "원",
-      "sub": "목표 150,000원 · 달성 7.9% (09.03~11.30)",
+      "sub": "목표 150,000원 · 달성 7.9% (09.03~11.30 · 12-01 조회값) · 최근 30일 클릭 19·구매 0",
       "tone": "amber"
     },
     {
@@ -32,7 +32,7 @@
       "label": "최종 승인까지 남은 금액",
       "value": "138,100",
       "unit": "원",
-      "sub": "150,000 − 11,900 · 09.02분 35,910원 창 밖으로",
+      "sub": "150,000 − 11,900 (90일 창 09.03~11.30 기준)",
       "tone": "plain"
     },
     {
@@ -40,52 +40,48 @@
       "label": "누적 수익",
       "value": "357",
       "unit": "원",
-      "sub": "최근 90일 확정 · 30일 357원",
+      "sub": "최근 90일 확정 · 12-01 조회값",
       "tone": "plain"
     },
     {
       "id": "channel_views",
-      "label": "공개 채널 누적 조회 (48건 중 36건 집계)",
-      "value": "3,625",
+      "label": "공개 채널 누적 조회",
+      "value": "4,069",
       "unit": "회",
-      "sub": "숏폼 3,531(쇼츠 2,452·틱톡 1,079) · 스레드 65(30일) · 블로그 29 · 릴스 6편 비활성화 · 12·13탄 신규 집계 전",
+      "sub": "숏폼 3,973(쇼츠 약 2,700 · 틱톡 1,273) · 스레드 67(30일) · 블로그 29 · 릴스 7편 웹 조회수 미표시",
       "tone": "gold"
     }
   ],
   "coupang": {
-    "label": "쿠팡 파트너스 · 최근 90일(09.03~11.30) / 30일(11.01~11.30) · 12-01 조회",
+    "label": "쿠팡 파트너스 · 최근 30일(11.02~12.01) 12-02 조회 / 90일은 12-01 조회값",
     "current": 11900,
     "target": 150000,
     "percent": 7.9,
     "currency": "원",
     "rows": [
       {
-        "label": "최근 90일 (09.03~11.30)",
-        "value": "클릭 14 · 구매 1건 · 11,900원"
-      },
-      {
-        "label": "최근 90일 수익",
-        "value": "357원 · 전환율 7.14%"
-      },
-      {
-        "label": "최근 30일 (11.01~11.30)",
-        "value": "클릭 14 · 구매 1건 · 11,900원"
+        "label": "최근 30일 (11.02~12.01)",
+        "value": "클릭 19 · 구매 0건 · 0원"
       },
       {
         "label": "최근 30일 수익",
-        "value": "357원 · 전환율 7.14%"
+        "value": "0원 · 전환율 0.00%"
       },
       {
-        "label": "11-29 하루",
-        "value": "클릭 0 · 구매 0 · 0원"
+        "label": "전일 대비",
+        "value": "클릭 14 → 19 (+5, 11-30분 신규 유입) · 구매 0 (11-01 구매가 창 밖으로)"
       },
       {
-        "label": "11-30 하루",
-        "value": "0 표시 (전일 데이터 16시 반영 전)"
+        "label": "최근 90일 (09.03~11.30)",
+        "value": "클릭 14 · 구매 1건 · 11,900원 (12-01 조회값)"
       },
       {
-        "label": "90일 창 경계",
-        "value": "09.02 구매 35,910원 창 밖 (12-01부터)로 90일 매출 47,810→11,900"
+        "label": "최근 90일 수익",
+        "value": "357원 · 전환율 7.14% (12-01 조회값)"
+      },
+      {
+        "label": "12-02 조회 메모",
+        "value": "90일 구간 재조회 실패 (날짜 선택기에서 09.03 선택이 반영되지 않음)"
       },
       {
         "label": "목표 금액",
@@ -93,7 +89,7 @@
       },
       {
         "label": "남은 금액",
-        "value": "138,100원"
+        "value": "138,100원 (90일 기준)"
       }
     ]
   },
@@ -101,49 +97,49 @@
     {
       "name": "쿠팡 파트너스",
       "state": "가동 중",
-      "detail": "90일(09.03~11.30) 클릭 14·구매 1·11,900원·수익 357원 / 목표 150,000원(7.9%) · 11-30 하루치 16시 반영 전 · 본인인증 기한 2026-12-06",
+      "detail": "30일(11.02~12.01) 클릭 19·구매 0·0원 (12-02 조회) / 90일(09.03~11.30) 클릭 14·구매 1·11,900원·수익 357원(12-01 조회값) · 본인인증 기한 2026-12-06(D-4)",
       "state_key": "active"
     },
     {
       "name": "네이버 쇼핑 커넥트",
       "state": "개설 완료",
-      "detail": "최근 30일(11.01~11.30) 클릭 32 · 상품주문 0건 · 판매금액 0원 · 예상수익 0원 (12-01 조회, 전일과 동일)",
+      "detail": "최근 30일(11.02~12.01) 클릭 32 · 상품주문 0건 · 판매 0원 · 예상수익 0원 (12-02 조회, 전일과 동일)",
       "state_key": "ready"
     },
     {
       "name": "토스 쉐어링크",
       "state": "미확인",
-      "detail": "휴대폰 본인인증 로그인 필요 — 이번 조회 미확인",
+      "detail": "로그인 풀림(12-02 비로그인 확인) — 휴대폰 본인인증 로그인 필요, 실적 미확인",
       "state_key": ""
     },
     {
       "name": "유튜브 쇼츠",
       "state": "운영 중",
-      "detail": "13편 · 구독자 1명 · 조회 1,209(3탄)/410/252(10탄)/217(11탄)/189/137/27/6/4/1/0 · 6탄 0회 · 좋아요 매트1·무드등1 · 12·13탄 12-01 08:16 공개(조회 집계 전)",
+      "detail": "13편 · 구독자 1명 · 조회 약 2,700 (③ 1.2천·410·252·251(12탄)·217·189·136·27·8(13탄)·6·4·1·0) · 12탄 251·13탄 8 · 좋아요 매트1·무드등1",
       "state_key": "ready"
     },
     {
       "name": "인스타그램 릴스",
       "state": "운영 중(새 계정)",
-      "detail": "이전 @kkulpicklog는 2026-11-30 영구 비활성화(재검토 불가) · 새 계정 @kkulpick.log 12-01 개설 · 릴스 7~13탄 7편 업로드(캡션·제휴 첫 댓글 포함, 09:00~10:45 나눠 게시) · 팔로워 0 · 조회 집계 전",
+      "detail": "@kkulpick.log · 릴스 7편(7~13탄) · 팔로워 0 · 웹 조회수 미표시(개인 계정이라 프로페셔널 대시보드 없음) · 조회 확인은 앱 인사이트 필요",
       "state_key": "ready"
     },
     {
       "name": "스레드",
       "state": "운영 중",
-      "detail": "12편 · 팔로워 0명 · 최근 30일 조회수 65 · 조회한 사람 34 · 반응 0 · 최신글 12탄(12-01 오전)",
+      "detail": "12편 · 팔로워 0명 · 최근 30일 조회 67 · 조회한 사람 36 · 반응 0 · 최신글 12탄",
       "state_key": "ready"
     },
     {
       "name": "틱톡",
       "state": "운영 중",
-      "detail": "13편 · 팔로워 2·좋아요 10 · 조회 269(3탄)/126(7탄)/116/94/93/91/78/77/71/64(11탄)/0 · 12·13탄 공개·댓글 각 2개",
+      "detail": "13편 · 팔로워 2·좋아요 10 · 조회 합 1,273 (3탄 271·7탄 132·2탄 121·4탄 94·5·6탄 93·13탄 84·1탄 83·8탄 78·12탄 77·10탄 75·11탄 72·9탄 0)",
       "state_key": "ready"
     },
     {
       "name": "네이버 블로그",
       "state": "운영 중",
-      "detail": "4편 · 11월 누적 조회 29(18/8/3) · 공감 0 · 12-01 08:26 12탄 발행(조회 집계 전)",
+      "detail": "4편 · 누적 조회 29(가습기 8·보습로션 18·온풍기 3·청소기 0) · 12-01~02 신규 조회 0 · 공감 0",
       "state_key": "ready"
     }
   ],
@@ -193,7 +189,7 @@
       "id": "threads-1",
       "platform": "스레드",
       "platform_key": "threads",
-      "kind": "스레드 · 조회수 미표시(30일 합 65)",
+      "kind": "스레드 · 조회수 미표시(30일 합 67)",
       "title": "가열식 가습기",
       "url": "https://www.threads.com/@kkulpicklog/post/DgPN2oLnx8j"
     },
@@ -201,7 +197,7 @@
       "id": "threads-2",
       "platform": "스레드",
       "platform_key": "threads",
-      "kind": "스레드 · 조회수 미표시(30일 합 65)",
+      "kind": "스레드 · 조회수 미표시(30일 합 67)",
       "title": "난방비 · 전기요",
       "url": "https://www.threads.com/@kkulpicklog/post/DgPOWbwHyXV"
     },
@@ -209,7 +205,7 @@
       "id": "threads-3",
       "platform": "스레드",
       "platform_key": "threads",
-      "kind": "스레드 · 조회수 미표시(30일 합 65)",
+      "kind": "스레드 · 조회수 미표시(30일 합 67)",
       "title": "욕실 온풍기 기준·가격",
       "url": "https://www.threads.com/@kkulpicklog/post/DgRgyLrn0v8"
     },
@@ -217,7 +213,7 @@
       "id": "threads-4",
       "platform": "스레드",
       "platform_key": "threads",
-      "kind": "스레드 · 조회수 미표시(30일 합 65)",
+      "kind": "스레드 · 조회수 미표시(30일 합 67)",
       "title": "욕실 온풍기 40분·가구원 전기요금",
       "url": "https://www.threads.com/@kkulpicklog/post/DgRhHaAHyTC"
     },
@@ -225,7 +221,7 @@
       "id": "threads-5",
       "platform": "스레드",
       "platform_key": "threads",
-      "kind": "스레드 · 조회수 미표시(30일 합 65)",
+      "kind": "스레드 · 조회수 미표시(30일 합 67)",
       "title": "택배·배달 현관 매트",
       "url": "https://www.threads.com/@kkulpicklog/post/DgUAPqRn24u"
     },
@@ -233,7 +229,7 @@
       "id": "threads-6",
       "platform": "스레드",
       "platform_key": "threads",
-      "kind": "스레드 · 조회수 미표시(30일 합 65)",
+      "kind": "스레드 · 조회수 미표시(30일 합 67)",
       "title": "신발 건조기",
       "url": "https://www.threads.com/@kkulpicklog/post/DgU7IhUnyi8"
     },
@@ -241,7 +237,7 @@
       "id": "threads-7",
       "platform": "스레드",
       "platform_key": "threads",
-      "kind": "스레드 · 조회수 미표시(30일 합 65)",
+      "kind": "스레드 · 조회수 미표시(30일 합 67)",
       "title": "우주 무드등",
       "url": "https://www.threads.com/@kkulpicklog/post/DgU7RpRn7SQ"
     },
@@ -249,7 +245,7 @@
       "id": "threads-8",
       "platform": "스레드",
       "platform_key": "threads",
-      "kind": "스레드 · 조회수 미표시(30일 합 65)",
+      "kind": "스레드 · 조회수 미표시(30일 합 67)",
       "title": "5면 발난로",
       "url": "https://www.threads.com/@kkulpicklog/post/DgU7b_En1e4"
     },
@@ -257,7 +253,7 @@
       "id": "threads-9",
       "platform": "스레드",
       "platform_key": "threads",
-      "kind": "스레드 · 조회수 미표시(30일 합 65)",
+      "kind": "스레드 · 조회수 미표시(30일 합 67)",
       "title": "유판 양털 캐시미어 이불",
       "url": "https://www.threads.com/@kkulpicklog/post/DgV90IXE4wL"
     },
@@ -265,7 +261,7 @@
       "id": "threads-10",
       "platform": "스레드",
       "platform_key": "threads",
-      "kind": "스레드 · 조회수 미표시(30일 합 65)",
+      "kind": "스레드 · 조회수 미표시(30일 합 67)",
       "title": "데비하우스 미니 제습기",
       "url": "https://www.threads.com/@kkulpicklog/post/DgV99joE-La"
     },
@@ -273,7 +269,7 @@
       "id": "threads-11",
       "platform": "스레드",
       "platform_key": "threads",
-      "kind": "스레드 · 조회수 미표시(30일 합 65)",
+      "kind": "스레드 · 조회수 미표시(30일 합 67)",
       "title": "쿠킨 2in1 샌드위치 와플메이커",
       "url": "https://www.threads.com/@kkulpicklog/post/DgV-GfwE2wR"
     },
@@ -289,7 +285,7 @@
       "id": "shorts-2",
       "platform": "유튜브 쇼츠",
       "platform_key": "youtube",
-      "kind": "숏폼 · 조회 137 · 좋아요 0",
+      "kind": "숏폼 · 조회 136 · 좋아요 0",
       "title": "쇼츠 ② 욕실 온풍기",
       "url": "https://youtube.com/shorts/VcWFSjK7_G0"
     },
@@ -297,7 +293,7 @@
       "id": "shorts-3",
       "platform": "유튜브 쇼츠",
       "platform_key": "youtube",
-      "kind": "숏폼 · 조회 1,209 · 좋아요 1",
+      "kind": "숏폼 · 조회 약 1.2천 · 좋아요 0",
       "title": "쇼츠 ③ 택배·배달 현관 매트",
       "url": "https://youtube.com/shorts/THLWJrGJRxE"
     },
@@ -313,7 +309,7 @@
       "id": "shorts-5",
       "platform": "유튜브 쇼츠",
       "platform_key": "youtube",
-      "kind": "숏폼 · 조회 410 · 좋아요 1",
+      "kind": "숏폼 · 조회 410 · 좋아요 0",
       "title": "쇼츠 ⑤ 우주 무드등",
       "url": "https://youtube.com/shorts/0s6Z4-9mq-k"
     },
@@ -353,7 +349,7 @@
       "id": "reels-1",
       "platform": "인스타그램 릴스",
       "platform_key": "instagram",
-      "kind": "릴스 · 비활성화(계정 영구 정지 — 수치 확인 불가)",
+      "kind": "릴스 · 비활성화(이전 계정 영구 정지 — 수치 확인 불가)",
       "title": "릴스 ①",
       "url": "https://www.instagram.com/reel/DgPPiLQzJyU/"
     },
@@ -361,7 +357,7 @@
       "id": "reels-2",
       "platform": "인스타그램 릴스",
       "platform_key": "instagram",
-      "kind": "릴스 · 비활성화(계정 영구 정지 — 수치 확인 불가)",
+      "kind": "릴스 · 비활성화(이전 계정 영구 정지 — 수치 확인 불가)",
       "title": "릴스 ② 욕실 온풍기",
       "url": "https://www.instagram.com/reels/DgRh6lJzm9A/"
     },
@@ -369,7 +365,7 @@
       "id": "reels-3",
       "platform": "인스타그램 릴스",
       "platform_key": "instagram",
-      "kind": "릴스 · 비활성화(계정 영구 정지 — 수치 확인 불가)",
+      "kind": "릴스 · 비활성화(이전 계정 영구 정지 — 수치 확인 불가)",
       "title": "릴스 ③ 택배·배달 현관 매트",
       "url": "https://www.instagram.com/reel/DgT_efbT0XC/"
     },
@@ -377,7 +373,7 @@
       "id": "reels-4",
       "platform": "인스타그램 릴스",
       "platform_key": "instagram",
-      "kind": "릴스 · 비활성화(계정 영구 정지 — 수치 확인 불가)",
+      "kind": "릴스 · 비활성화(이전 계정 영구 정지 — 수치 확인 불가)",
       "title": "릴스 ④ 신발 건조기",
       "url": "https://www.instagram.com/reel/DgU45Q5zbm0/"
     },
@@ -385,7 +381,7 @@
       "id": "reels-5",
       "platform": "인스타그램 릴스",
       "platform_key": "instagram",
-      "kind": "릴스 · 비활성화(계정 영구 정지 — 수치 확인 불가)",
+      "kind": "릴스 · 비활성화(이전 계정 영구 정지 — 수치 확인 불가)",
       "title": "릴스 ⑤ 우주 무드등",
       "url": "https://www.instagram.com/reel/DgU5Qt9TF8V/"
     },
@@ -393,7 +389,7 @@
       "id": "reels-6",
       "platform": "인스타그램 릴스",
       "platform_key": "instagram",
-      "kind": "릴스 · 비활성화(계정 영구 정지 — 수치 확인 불가)",
+      "kind": "릴스 · 비활성화(이전 계정 영구 정지 — 수치 확인 불가)",
       "title": "릴스 ⑥ 5면 발난로",
       "url": "https://www.instagram.com/reel/DgU5ln0Tjmn/"
     },
@@ -401,7 +397,7 @@
       "id": "reels-7",
       "platform": "인스타그램 릴스",
       "platform_key": "instagram",
-      "kind": "릴스 · 조회 집계 전(12-01 게시)",
+      "kind": "릴스 · 웹 조회수 미표시(개인 계정)",
       "title": "릴스 ⑦ 유판 양털 이불",
       "url": "https://www.instagram.com/p/DgYpChkBJLS/"
     },
@@ -409,7 +405,7 @@
       "id": "reels-8",
       "platform": "인스타그램 릴스",
       "platform_key": "instagram",
-      "kind": "릴스 · 조회 집계 전(12-01 게시)",
+      "kind": "릴스 · 웹 조회수 미표시(개인 계정)",
       "title": "릴스 ⑧ 미니 제습기",
       "url": "https://www.instagram.com/p/DgYpbWvh2LC/"
     },
@@ -417,7 +413,7 @@
       "id": "reels-9",
       "platform": "인스타그램 릴스",
       "platform_key": "instagram",
-      "kind": "릴스 · 조회 집계 전(12-01 게시)",
+      "kind": "릴스 · 웹 조회수 미표시(개인 계정)",
       "title": "릴스 ⑨ 와플메이커",
       "url": "https://www.instagram.com/p/DgYpw8shVHP/"
     },
@@ -425,7 +421,7 @@
       "id": "reels-10",
       "platform": "인스타그램 릴스",
       "platform_key": "instagram",
-      "kind": "릴스 · 조회 집계 전(12-01 게시)",
+      "kind": "릴스 · 웹 조회수 미표시(개인 계정)",
       "title": "릴스 ⑩ 회오리 머그컵",
       "url": "https://www.instagram.com/p/DgYqIIQBaZV/"
     },
@@ -433,7 +429,7 @@
       "id": "reels-11",
       "platform": "인스타그램 릴스",
       "platform_key": "instagram",
-      "kind": "릴스 · 조회 집계 전(12-01 게시)",
+      "kind": "릴스 · 웹 조회수 미표시(개인 계정)",
       "title": "릴스 ⑪ 미니 실링기",
       "url": "https://www.instagram.com/p/DgYqd5Lhq__/"
     },
@@ -441,7 +437,7 @@
       "id": "reels-12",
       "platform": "인스타그램 릴스",
       "platform_key": "instagram",
-      "kind": "릴스 · 조회 집계 전(12-01 게시)",
+      "kind": "릴스 · 웹 조회수 미표시(개인 계정)",
       "title": "릴스 ⑫ 차량용 무선 청소기",
       "url": "https://www.instagram.com/p/DgYxyjqhP1w/"
     },
@@ -449,7 +445,7 @@
       "id": "reels-13",
       "platform": "인스타그램 릴스",
       "platform_key": "instagram",
-      "kind": "릴스 · 조회 집계 전(12-01 게시)",
+      "kind": "릴스 · 웹 조회수 미표시(개인 계정)",
       "title": "릴스 ⑬ 자석 창문닦이",
       "url": "https://www.instagram.com/p/DgY0uEmBmHv/"
     },
@@ -457,7 +453,7 @@
       "id": "tiktok-1",
       "platform": "틱톡",
       "platform_key": "tiktok",
-      "kind": "숏폼 · 조회 78",
+      "kind": "숏폼 · 조회 83",
       "title": "틱톡 ①",
       "url": "https://www.tiktok.com/@kkulpicklog/video/7712765628578286854"
     },
@@ -465,7 +461,7 @@
       "id": "tiktok-2",
       "platform": "틱톡",
       "platform_key": "tiktok",
-      "kind": "숏폼 · 조회 116",
+      "kind": "숏폼 · 조회 121",
       "title": "틱톡 ② 욕실 온풍기",
       "url": "https://www.tiktok.com/@kkulpicklog/video/7713094932352896277"
     },
@@ -473,7 +469,7 @@
       "id": "tiktok-3",
       "platform": "틱톡",
       "platform_key": "tiktok",
-      "kind": "숏폼 · 조회 269",
+      "kind": "숏폼 · 조회 271",
       "title": "틱톡 ③ 택배·배달 현관 매트",
       "url": "https://www.tiktok.com/@kkulpicklog/video/7713449536353586452"
     },
@@ -489,7 +485,7 @@
       "id": "tiktok-5",
       "platform": "틱톡",
       "platform_key": "tiktok",
-      "kind": "숏폼 · 조회 91",
+      "kind": "숏폼 · 조회 93",
       "title": "틱톡 ⑤ 우주 무드등",
       "url": "https://www.tiktok.com/@kkulpicklog/video/7713580754189470997"
     },
@@ -505,7 +501,7 @@
       "id": "tiktok-7",
       "platform": "틱톡",
       "platform_key": "tiktok",
-      "kind": "숏폼 · 조회 126",
+      "kind": "숏폼 · 조회 132",
       "title": "틱톡 ⑦ 유판 양털 캐시미어 이불",
       "url": "https://www.tiktok.com/@kkulpicklog/video/7713734250155085076"
     },
@@ -513,7 +509,7 @@
       "id": "tiktok-8",
       "platform": "틱톡",
       "platform_key": "tiktok",
-      "kind": "숏폼 · 조회 77",
+      "kind": "숏폼 · 조회 78",
       "title": "틱톡 ⑧ 데비하우스 미니 제습기",
       "url": "https://www.tiktok.com/@kkulpicklog/video/7713734568192265493"
     },
@@ -545,7 +541,7 @@
       "id": "tiktok-10",
       "platform": "틱톡",
       "platform_key": "tiktok",
-      "kind": "숏폼 · 조회 71",
+      "kind": "숏폼 · 조회 75",
       "title": "틱톡 ⑩ 회오리 머그컵",
       "url": "https://www.tiktok.com/@kkulpicklog/video/7713971761879977236"
     },
@@ -553,7 +549,7 @@
       "id": "tiktok-11",
       "platform": "틱톡",
       "platform_key": "tiktok",
-      "kind": "숏폼 · 조회 64",
+      "kind": "숏폼 · 조회 72",
       "title": "틱톡 ⑪ 미니 실링기",
       "url": "https://www.tiktok.com/@kkulpicklog/video/7713972223018568981"
     },
@@ -577,7 +573,7 @@
       "id": "shorts-12",
       "platform": "유튜브 쇼츠",
       "platform_key": "youtube",
-      "kind": "숏폼 · 조회 0 · 좋아요 0",
+      "kind": "숏폼 · 조회 251 · 좋아요 0",
       "title": "쇼츠 ⑫ 차량용 무선 청소기",
       "url": "https://youtube.com/shorts/tYwdupPkcjI"
     },
@@ -585,7 +581,7 @@
       "id": "shorts-13",
       "platform": "유튜브 쇼츠",
       "platform_key": "youtube",
-      "kind": "숏폼 · 조회 0 · 좋아요 0",
+      "kind": "숏폼 · 조회 8 · 좋아요 0",
       "title": "쇼츠 ⑬ 자석 창문닦이",
       "url": "https://youtube.com/shorts/MpawRgCZvY4"
     },
@@ -593,7 +589,7 @@
       "id": "tiktok-12",
       "platform": "틱톡",
       "platform_key": "tiktok",
-      "kind": "숏폼 · 조회 2 · 댓글 2",
+      "kind": "숏폼 · 조회 77 · 댓글 2",
       "title": "틱톡 ⑫ 차량용 무선 청소기",
       "url": "https://www.tiktok.com/@kkulpicklog/video/7714108181944749332"
     },
@@ -601,7 +597,7 @@
       "id": "tiktok-13",
       "platform": "틱톡",
       "platform_key": "tiktok",
-      "kind": "숏폼 · 조회 1 · 댓글 2",
+      "kind": "숏폼 · 조회 84 · 댓글 2",
       "title": "틱톡 ⑬ 자석 창문닦이",
       "url": "https://www.tiktok.com/@kkulpicklog/video/7714108400589655348"
     }
@@ -874,7 +870,7 @@
     {
       "id": "coupang-verify",
       "task": "쿠팡 파트너스 본인인증",
-      "detail": "기한 2026-12-06 (5일 남음)",
+      "detail": "기한 2026-12-06 (4일 남음)",
       "urgent": true
     },
     {
@@ -886,7 +882,7 @@
     {
       "id": "toss-login",
       "task": "토스 쉐어링크 실적 조회 로그인",
-      "detail": "휴대폰 본인인증 필요 (확인 대기)",
+      "detail": "로그인 풀림 확인(12-02) — 휴대폰 본인인증으로 다시 로그인 필요",
       "urgent": false
     }
   ]
