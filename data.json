@@ -14,9 +14,9 @@
   {
    "id": "contents",
    "label": "발행한 콘텐츠",
-   "value": "57",
+   "value": "60",
    "unit": "건",
-   "sub": "블로그 5 · 스레드 13 · 숏폼 39 (12-03 신규 게시 없음 · 14탄 유튜브 처리 중·틱톡 미게시·인스타 업로드 보류)",
+   "sub": "블로그 5 · 스레드 14 · 숏폼 41 (12-03 15탄 게시: 유튜브·틱톡·스레드 · 14탄 유튜브 처리 중·틱톡 미게시)",
    "tone": "gold"
   },
   {
@@ -151,12 +151,12 @@
   },
   {
    "label": "스레드",
-   "value": 13,
+   "value": 14,
    "color": "#B47BFF"
   },
   {
    "label": "숏폼 (쇼츠·릴스·틱톡)",
-   "value": 39,
+   "value": 41,
    "color": "#E8B33C"
   }
  ],
@@ -616,6 +616,30 @@
    "kind": "스레드 · 4타래+링크 답글",
    "title": "스레드 ⑭ 셔츠 주름 스팀다리미",
    "url": "https://www.threads.com/@kkulpicklog/post/DgbQ3psn7wH"
+  },
+  {
+   "id": "youtube-15",
+   "platform": "유튜브 쇼츠",
+   "platform_key": "youtube",
+   "kind": "숏폼 · 업로드 중(공개 대기) · 첫 댓글 대기",
+   "title": "쇼츠 ⑮ 연말 홈파티 에어프라이어",
+   "url": "https://youtube.com/shorts/ZP_V8-zETUU"
+  },
+  {
+   "id": "tiktok-15",
+   "platform": "틱톡",
+   "platform_key": "tiktok",
+   "kind": "숏폼 · 조회 0 · 댓글 2",
+   "title": "틱톡 ⑮ 연말 홈파티 에어프라이어",
+   "url": "https://www.tiktok.com/@kkulpicklog/video/7714848735657757973"
+  },
+  {
+   "id": "threads-15",
+   "platform": "스레드",
+   "platform_key": "threads",
+   "kind": "스레드 · 4타래+링크 답글",
+   "title": "스레드 ⑮ 연말 홈파티 에어프라이어",
+   "url": "https://www.threads.com/@kkulpicklog/post/Dgdsj9-E7qT"
   }
  ],
  "affiliates": [
@@ -850,6 +874,14 @@
    "platform_key": "coupang",
    "commission": 3,
    "url": "https://link.coupang.com/a/i8GZqMA6lE"
+  },
+  {
+   "product": "홈플래닛 에어프라이어 3.5L AF-611 (블랙, 다이얼식)",
+   "category": "주방가전",
+   "platform": "쿠팡",
+   "platform_key": "coupang",
+   "commission": 3,
+   "url": "https://link.coupang.com/a/jalYRspDnE"
   }
  ],
  "channels": [
