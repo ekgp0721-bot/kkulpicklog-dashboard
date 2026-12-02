@@ -1,889 +1,913 @@
 {
-  "brand": {
-    "name": "꿀픽로그",
-    "handle": "@kkulpicklog",
-    "tagline": "꿀템만 골라 담는 리뷰 로그",
-    "dashboard_title": "수익화 대시보드"
+ "brand": {
+  "name": "꿀픽로그",
+  "handle": "@kkulpicklog",
+  "tagline": "꿀템만 골라 담는 리뷰 로그",
+  "dashboard_title": "수익화 대시보드"
+ },
+ "meta": {
+  "updated_at": "2026-12-02",
+  "updated_label": "2026년 12월 2일 기준",
+  "note": "이 파일(data.json)만 수정해서 올리면 대시보드에 그대로 반영됩니다. 2026-12-02 14탄(필립스 핸디형 스팀다리미 STH1000/10 35,500원·쿠폰 34,500원) 발행: 네이버 블로그 발행+링크 7곳 클릭 검증 완료(https://blog.naver.com/beat1it/224500781657), 스레드 4타래+제휴 링크 답글 게시(DgbQ3psn7wH). 유튜브 쇼츠는 게시 승인 후 업로드 중(https://youtube.com/shorts/l9uLVD1rPZ8, 완료 시 자동 공개), 틱톡은 99%에서 마지막 0.1MB 정체로 미게시 — 12-02 오전 브라우저 업로드 회선이 비정상적으로 느려 3차 재시도까지 반복 정체. 인스타 @kkulpick.log는 웹 접속 시 사람 확인(캡차) 화면이 떠 업로드 보류(폰 앱에서 직접 인증 후 가능). 기존 수치: 유튜브 13편 조회 약 2,700회, 틱톡 13편 합 1,273회, 스레드 최근 30일 67회, 블로그 누적 29회, 쿠팡 파트너스 30일 클릭 19·구매 0, 90일 11,900원·수익 357원(12-01~02 조회값)."
+ },
+ "kpis": [
+  {
+   "id": "contents",
+   "label": "발행한 콘텐츠",
+   "value": "57",
+   "unit": "건",
+   "sub": "블로그 5 · 스레드 13 · 숏폼 39 (12-02 신규 2건 · 인스타 릴스 7편 포함 · 14탄 유튜브·틱톡 업로드 지연 중)",
+   "tone": "gold"
   },
-  "meta": {
-    "updated_at": "2026-12-02",
-    "updated_label": "2026년 12월 2일 기준",
-    "note": "이 파일(data.json)만 수정해서 올리면 대시보드에 그대로 반영됩니다. 2026-12-02 오전 갱신: 신규 발행 0건(콘텐츠 55건 그대로). 유튜브 13편 조회 약 2,700회(12탄 251·13탄 8), 틱톡 13편 합 1,273회, 스레드 최근 30일 67회, 블로그 누적 29회(12-01~02 신규 조회 0). 인스타 릴스 7편은 프로필 릴스 탭에서 조회수 확인(합 238, 11탄 105가 최다). 쿠팡 파트너스 30일(11.02~12.01) 클릭 19·구매 0건, 90일 구간은 날짜 선택기 오류로 12-02 재조회 실패해 12-01 조회값(클릭 14·구매 1·11,900원·수익 357원)을 표시. 네이버 쇼핑 커넥트 클릭 32·주문 0(변동 없음). 토스 쉐어링크는 로그인이 풀려 미확인."
+  {
+   "id": "coupang_goal",
+   "label": "쿠팡 파트너스 90일 실적",
+   "value": "11,900",
+   "unit": "원",
+   "sub": "목표 150,000원 · 달성 7.9% (09.03~11.30 · 12-01 조회값) · 최근 30일 클릭 19·구매 0",
+   "tone": "amber"
   },
-  "kpis": [
-    {
-      "id": "contents",
-      "label": "발행한 콘텐츠",
-      "value": "55",
-      "unit": "건",
-      "sub": "블로그 4 · 스레드 12 · 숏폼 39 (12-02 신규 0건 · 인스타 릴스 7편 포함)",
-      "tone": "gold"
-    },
-    {
-      "id": "coupang_goal",
-      "label": "쿠팡 파트너스 90일 실적",
-      "value": "11,900",
-      "unit": "원",
-      "sub": "목표 150,000원 · 달성 7.9% (09.03~11.30 · 12-01 조회값) · 최근 30일 클릭 19·구매 0",
-      "tone": "amber"
-    },
-    {
-      "id": "coupang_remain",
-      "label": "최종 승인까지 남은 금액",
-      "value": "138,100",
-      "unit": "원",
-      "sub": "150,000 − 11,900 (90일 창 09.03~11.30 기준)",
-      "tone": "plain"
-    },
-    {
-      "id": "coupang_total",
-      "label": "누적 수익",
-      "value": "357",
-      "unit": "원",
-      "sub": "최근 90일 확정 · 12-01 조회값",
-      "tone": "plain"
-    },
-    {
-      "id": "channel_views",
-      "label": "공개 채널 누적 조회",
-      "value": "4,307",
-      "unit": "회",
-      "sub": "숏폼 4,211(쇼츠 약 2,700 · 틱톡 1,273 · 릴스 238) · 스레드 67(30일) · 블로그 29",
-      "tone": "gold"
-    }
-  ],
-  "coupang": {
-    "label": "쿠팡 파트너스 · 최근 30일(11.02~12.01) 12-02 조회 / 90일은 12-01 조회값",
-    "current": 11900,
-    "target": 150000,
-    "percent": 7.9,
-    "currency": "원",
-    "rows": [
-      {
-        "label": "최근 30일 (11.02~12.01)",
-        "value": "클릭 19 · 구매 0건 · 0원"
-      },
-      {
-        "label": "최근 30일 수익",
-        "value": "0원 · 전환율 0.00%"
-      },
-      {
-        "label": "전일 대비",
-        "value": "클릭 14 → 19 (+5, 11-30분 신규 유입) · 구매 0 (11-01 구매가 창 밖으로)"
-      },
-      {
-        "label": "최근 90일 (09.03~11.30)",
-        "value": "클릭 14 · 구매 1건 · 11,900원 (12-01 조회값)"
-      },
-      {
-        "label": "최근 90일 수익",
-        "value": "357원 · 전환율 7.14% (12-01 조회값)"
-      },
-      {
-        "label": "12-02 조회 메모",
-        "value": "90일 구간 재조회 실패 (날짜 선택기에서 09.03 선택이 반영되지 않음)"
-      },
-      {
-        "label": "목표 금액",
-        "value": "150,000원"
-      },
-      {
-        "label": "남은 금액",
-        "value": "138,100원 (90일 기준)"
-      }
-    ]
+  {
+   "id": "coupang_remain",
+   "label": "최종 승인까지 남은 금액",
+   "value": "138,100",
+   "unit": "원",
+   "sub": "150,000 − 11,900 (90일 창 09.03~11.30 기준)",
+   "tone": "plain"
   },
-  "platform_status": [
-    {
-      "name": "쿠팡 파트너스",
-      "state": "가동 중",
-      "detail": "30일(11.02~12.01) 클릭 19·구매 0·0원 (12-02 조회) / 90일(09.03~11.30) 클릭 14·구매 1·11,900원·수익 357원(12-01 조회값) · 본인인증 기한 2026-12-06(D-4)",
-      "state_key": "active"
-    },
-    {
-      "name": "네이버 쇼핑 커넥트",
-      "state": "개설 완료",
-      "detail": "최근 30일(11.02~12.01) 클릭 32 · 상품주문 0건 · 판매 0원 · 예상수익 0원 (12-02 조회, 전일과 동일)",
-      "state_key": "ready"
-    },
-    {
-      "name": "토스 쉐어링크",
-      "state": "미확인",
-      "detail": "로그인 풀림(12-02 비로그인 확인) — 휴대폰 본인인증 로그인 필요, 실적 미확인",
-      "state_key": ""
-    },
-    {
-      "name": "유튜브 쇼츠",
-      "state": "운영 중",
-      "detail": "13편 · 구독자 1명 · 조회 약 2,700 (③ 1.2천·410·252·251(12탄)·217·189·136·27·8(13탄)·6·4·1·0) · 12탄 251·13탄 8 · 좋아요 매트1·무드등1",
-      "state_key": "ready"
-    },
-    {
-      "name": "인스타그램 릴스",
-      "state": "운영 중(새 계정)",
-      "detail": "@kkulpick.log · 릴스 7편(7~13탄) · 조회 합 238 (13탄 22·12탄 20·11탄 105·10탄 14·9탄 40·8탄 20·7탄 17) · 팔로워 0 · 포스트 페이지엔 조회수 미표시, 릴스 탭에서만 보임",
-      "state_key": "ready"
-    },
-    {
-      "name": "스레드",
-      "state": "운영 중",
-      "detail": "12편 · 팔로워 0명 · 최근 30일 조회 67 · 조회한 사람 36 · 반응 0 · 최신글 12탄",
-      "state_key": "ready"
-    },
-    {
-      "name": "틱톡",
-      "state": "운영 중",
-      "detail": "13편 · 팔로워 2·좋아요 10 · 조회 합 1,273 (3탄 271·7탄 132·2탄 121·4탄 94·5·6탄 93·13탄 84·1탄 83·8탄 78·12탄 77·10탄 75·11탄 72·9탄 0)",
-      "state_key": "ready"
-    },
-    {
-      "name": "네이버 블로그",
-      "state": "운영 중",
-      "detail": "4편 · 누적 조회 29(가습기 8·보습로션 18·온풍기 3·청소기 0) · 12-01~02 신규 조회 0 · 공감 0",
-      "state_key": "ready"
-    }
-  ],
-  "content_mix": [
-    {
-      "label": "블로그",
-      "value": 4,
-      "color": "#3BC48C"
-    },
-    {
-      "label": "스레드",
-      "value": 12,
-      "color": "#B47BFF"
-    },
-    {
-      "label": "숏폼 (쇼츠·릴스·틱톡)",
-      "value": 39,
-      "color": "#E8B33C"
-    }
-  ],
-  "contents": [
-    {
-      "id": "blog-1",
-      "platform": "네이버 블로그",
-      "platform_key": "blog",
-      "kind": "블로그 · 조회 8 · 공감 0 · 댓글 0",
-      "title": "가열식 가습기 비교",
-      "url": "https://blog.naver.com/beat1it/224494532329"
-    },
-    {
-      "id": "blog-2",
-      "platform": "네이버 블로그",
-      "platform_key": "blog",
-      "kind": "블로그 · 조회 18 · 공감 0 · 댓글 0",
-      "title": "보습로션 비교",
-      "url": "https://blog.naver.com/beat1it/224494808961"
-    },
-    {
-      "id": "blog-3",
-      "platform": "네이버 블로그",
-      "platform_key": "blog",
-      "kind": "블로그 · 조회 3 · 공감 0 · 댓글 1",
-      "title": "욕실 온풍기 비교",
-      "url": "https://blog.naver.com/beat1it/224495882125"
-    },
-    {
-      "id": "threads-1",
-      "platform": "스레드",
-      "platform_key": "threads",
-      "kind": "스레드 · 조회수 미표시(30일 합 67)",
-      "title": "가열식 가습기",
-      "url": "https://www.threads.com/@kkulpicklog/post/DgPN2oLnx8j"
-    },
-    {
-      "id": "threads-2",
-      "platform": "스레드",
-      "platform_key": "threads",
-      "kind": "스레드 · 조회수 미표시(30일 합 67)",
-      "title": "난방비 · 전기요",
-      "url": "https://www.threads.com/@kkulpicklog/post/DgPOWbwHyXV"
-    },
-    {
-      "id": "threads-3",
-      "platform": "스레드",
-      "platform_key": "threads",
-      "kind": "스레드 · 조회수 미표시(30일 합 67)",
-      "title": "욕실 온풍기 기준·가격",
-      "url": "https://www.threads.com/@kkulpicklog/post/DgRgyLrn0v8"
-    },
-    {
-      "id": "threads-4",
-      "platform": "스레드",
-      "platform_key": "threads",
-      "kind": "스레드 · 조회수 미표시(30일 합 67)",
-      "title": "욕실 온풍기 40분·가구원 전기요금",
-      "url": "https://www.threads.com/@kkulpicklog/post/DgRhHaAHyTC"
-    },
-    {
-      "id": "threads-5",
-      "platform": "스레드",
-      "platform_key": "threads",
-      "kind": "스레드 · 조회수 미표시(30일 합 67)",
-      "title": "택배·배달 현관 매트",
-      "url": "https://www.threads.com/@kkulpicklog/post/DgUAPqRn24u"
-    },
-    {
-      "id": "threads-6",
-      "platform": "스레드",
-      "platform_key": "threads",
-      "kind": "스레드 · 조회수 미표시(30일 합 67)",
-      "title": "신발 건조기",
-      "url": "https://www.threads.com/@kkulpicklog/post/DgU7IhUnyi8"
-    },
-    {
-      "id": "threads-7",
-      "platform": "스레드",
-      "platform_key": "threads",
-      "kind": "스레드 · 조회수 미표시(30일 합 67)",
-      "title": "우주 무드등",
-      "url": "https://www.threads.com/@kkulpicklog/post/DgU7RpRn7SQ"
-    },
-    {
-      "id": "threads-8",
-      "platform": "스레드",
-      "platform_key": "threads",
-      "kind": "스레드 · 조회수 미표시(30일 합 67)",
-      "title": "5면 발난로",
-      "url": "https://www.threads.com/@kkulpicklog/post/DgU7b_En1e4"
-    },
-    {
-      "id": "threads-9",
-      "platform": "스레드",
-      "platform_key": "threads",
-      "kind": "스레드 · 조회수 미표시(30일 합 67)",
-      "title": "유판 양털 캐시미어 이불",
-      "url": "https://www.threads.com/@kkulpicklog/post/DgV90IXE4wL"
-    },
-    {
-      "id": "threads-10",
-      "platform": "스레드",
-      "platform_key": "threads",
-      "kind": "스레드 · 조회수 미표시(30일 합 67)",
-      "title": "데비하우스 미니 제습기",
-      "url": "https://www.threads.com/@kkulpicklog/post/DgV99joE-La"
-    },
-    {
-      "id": "threads-11",
-      "platform": "스레드",
-      "platform_key": "threads",
-      "kind": "스레드 · 조회수 미표시(30일 합 67)",
-      "title": "쿠킨 2in1 샌드위치 와플메이커",
-      "url": "https://www.threads.com/@kkulpicklog/post/DgV-GfwE2wR"
-    },
-    {
-      "id": "shorts-1",
-      "platform": "유튜브 쇼츠",
-      "platform_key": "youtube",
-      "kind": "숏폼 · 조회 27 · 좋아요 0",
-      "title": "쇼츠 ①",
-      "url": "https://youtube.com/shorts/Ggiqw7aAhE4"
-    },
-    {
-      "id": "shorts-2",
-      "platform": "유튜브 쇼츠",
-      "platform_key": "youtube",
-      "kind": "숏폼 · 조회 136 · 좋아요 0",
-      "title": "쇼츠 ② 욕실 온풍기",
-      "url": "https://youtube.com/shorts/VcWFSjK7_G0"
-    },
-    {
-      "id": "shorts-3",
-      "platform": "유튜브 쇼츠",
-      "platform_key": "youtube",
-      "kind": "숏폼 · 조회 약 1.2천 · 좋아요 0",
-      "title": "쇼츠 ③ 택배·배달 현관 매트",
-      "url": "https://youtube.com/shorts/THLWJrGJRxE"
-    },
-    {
-      "id": "shorts-4",
-      "platform": "유튜브 쇼츠",
-      "platform_key": "youtube",
-      "kind": "숏폼 · 조회 189 · 좋아요 0",
-      "title": "쇼츠 ④ 신발 건조기",
-      "url": "https://youtube.com/shorts/LN36xRK42_8"
-    },
-    {
-      "id": "shorts-5",
-      "platform": "유튜브 쇼츠",
-      "platform_key": "youtube",
-      "kind": "숏폼 · 조회 410 · 좋아요 0",
-      "title": "쇼츠 ⑤ 우주 무드등",
-      "url": "https://youtube.com/shorts/0s6Z4-9mq-k"
-    },
-    {
-      "id": "shorts-6",
-      "platform": "유튜브 쇼츠",
-      "platform_key": "youtube",
-      "kind": "숏폼 · 조회 0 · 좋아요 0",
-      "title": "쇼츠 ⑥ 5면 발난로",
-      "url": "https://youtube.com/shorts/pnTQwHssQ9I"
-    },
-    {
-      "id": "shorts-7",
-      "platform": "유튜브 쇼츠",
-      "platform_key": "youtube",
-      "kind": "숏폼 · 조회 6 · 좋아요 0",
-      "title": "쇼츠 ⑦ 유판 양털 캐시미어 이불",
-      "url": "https://youtube.com/shorts/R5EGqiGV-ew"
-    },
-    {
-      "id": "shorts-8",
-      "platform": "유튜브 쇼츠",
-      "platform_key": "youtube",
-      "kind": "숏폼 · 조회 1 · 좋아요 0",
-      "title": "쇼츠 ⑧ 데비하우스 미니 제습기",
-      "url": "https://youtube.com/shorts/1RRinx-ziu4"
-    },
-    {
-      "id": "shorts-9",
-      "platform": "유튜브 쇼츠",
-      "platform_key": "youtube",
-      "kind": "숏폼 · 조회 4 · 좋아요 0",
-      "title": "쇼츠 ⑨ 쿠킨 2in1 샌드위치 와플메이커",
-      "url": "https://youtube.com/shorts/gwZjLRO1p6U"
-    },
-    {
-      "id": "reels-1",
-      "platform": "인스타그램 릴스",
-      "platform_key": "instagram",
-      "kind": "릴스 · 비활성화(이전 계정 영구 정지 — 수치 확인 불가)",
-      "title": "릴스 ①",
-      "url": "https://www.instagram.com/reel/DgPPiLQzJyU/"
-    },
-    {
-      "id": "reels-2",
-      "platform": "인스타그램 릴스",
-      "platform_key": "instagram",
-      "kind": "릴스 · 비활성화(이전 계정 영구 정지 — 수치 확인 불가)",
-      "title": "릴스 ② 욕실 온풍기",
-      "url": "https://www.instagram.com/reels/DgRh6lJzm9A/"
-    },
-    {
-      "id": "reels-3",
-      "platform": "인스타그램 릴스",
-      "platform_key": "instagram",
-      "kind": "릴스 · 비활성화(이전 계정 영구 정지 — 수치 확인 불가)",
-      "title": "릴스 ③ 택배·배달 현관 매트",
-      "url": "https://www.instagram.com/reel/DgT_efbT0XC/"
-    },
-    {
-      "id": "reels-4",
-      "platform": "인스타그램 릴스",
-      "platform_key": "instagram",
-      "kind": "릴스 · 비활성화(이전 계정 영구 정지 — 수치 확인 불가)",
-      "title": "릴스 ④ 신발 건조기",
-      "url": "https://www.instagram.com/reel/DgU45Q5zbm0/"
-    },
-    {
-      "id": "reels-5",
-      "platform": "인스타그램 릴스",
-      "platform_key": "instagram",
-      "kind": "릴스 · 비활성화(이전 계정 영구 정지 — 수치 확인 불가)",
-      "title": "릴스 ⑤ 우주 무드등",
-      "url": "https://www.instagram.com/reel/DgU5Qt9TF8V/"
-    },
-    {
-      "id": "reels-6",
-      "platform": "인스타그램 릴스",
-      "platform_key": "instagram",
-      "kind": "릴스 · 비활성화(이전 계정 영구 정지 — 수치 확인 불가)",
-      "title": "릴스 ⑥ 5면 발난로",
-      "url": "https://www.instagram.com/reel/DgU5ln0Tjmn/"
-    },
-    {
-      "id": "reels-7",
-      "platform": "인스타그램 릴스",
-      "platform_key": "instagram",
-      "kind": "릴스 · 조회 17",
-      "title": "릴스 ⑦ 유판 양털 이불",
-      "url": "https://www.instagram.com/p/DgYpChkBJLS/"
-    },
-    {
-      "id": "reels-8",
-      "platform": "인스타그램 릴스",
-      "platform_key": "instagram",
-      "kind": "릴스 · 조회 20",
-      "title": "릴스 ⑧ 미니 제습기",
-      "url": "https://www.instagram.com/p/DgYpbWvh2LC/"
-    },
-    {
-      "id": "reels-9",
-      "platform": "인스타그램 릴스",
-      "platform_key": "instagram",
-      "kind": "릴스 · 조회 40",
-      "title": "릴스 ⑨ 와플메이커",
-      "url": "https://www.instagram.com/p/DgYpw8shVHP/"
-    },
-    {
-      "id": "reels-10",
-      "platform": "인스타그램 릴스",
-      "platform_key": "instagram",
-      "kind": "릴스 · 조회 14",
-      "title": "릴스 ⑩ 회오리 머그컵",
-      "url": "https://www.instagram.com/p/DgYqIIQBaZV/"
-    },
-    {
-      "id": "reels-11",
-      "platform": "인스타그램 릴스",
-      "platform_key": "instagram",
-      "kind": "릴스 · 조회 105",
-      "title": "릴스 ⑪ 미니 실링기",
-      "url": "https://www.instagram.com/p/DgYqd5Lhq__/"
-    },
-    {
-      "id": "reels-12",
-      "platform": "인스타그램 릴스",
-      "platform_key": "instagram",
-      "kind": "릴스 · 조회 20",
-      "title": "릴스 ⑫ 차량용 무선 청소기",
-      "url": "https://www.instagram.com/p/DgYxyjqhP1w/"
-    },
-    {
-      "id": "reels-13",
-      "platform": "인스타그램 릴스",
-      "platform_key": "instagram",
-      "kind": "릴스 · 조회 22",
-      "title": "릴스 ⑬ 자석 창문닦이",
-      "url": "https://www.instagram.com/p/DgY0uEmBmHv/"
-    },
-    {
-      "id": "tiktok-1",
-      "platform": "틱톡",
-      "platform_key": "tiktok",
-      "kind": "숏폼 · 조회 83",
-      "title": "틱톡 ①",
-      "url": "https://www.tiktok.com/@kkulpicklog/video/7712765628578286854"
-    },
-    {
-      "id": "tiktok-2",
-      "platform": "틱톡",
-      "platform_key": "tiktok",
-      "kind": "숏폼 · 조회 121",
-      "title": "틱톡 ② 욕실 온풍기",
-      "url": "https://www.tiktok.com/@kkulpicklog/video/7713094932352896277"
-    },
-    {
-      "id": "tiktok-3",
-      "platform": "틱톡",
-      "platform_key": "tiktok",
-      "kind": "숏폼 · 조회 271",
-      "title": "틱톡 ③ 택배·배달 현관 매트",
-      "url": "https://www.tiktok.com/@kkulpicklog/video/7713449536353586452"
-    },
-    {
-      "id": "tiktok-4",
-      "platform": "틱톡",
-      "platform_key": "tiktok",
-      "kind": "숏폼 · 조회 94",
-      "title": "틱톡 ④ 신발 건조기",
-      "url": "https://www.tiktok.com/@kkulpicklog/video/7713580161668664597"
-    },
-    {
-      "id": "tiktok-5",
-      "platform": "틱톡",
-      "platform_key": "tiktok",
-      "kind": "숏폼 · 조회 93",
-      "title": "틱톡 ⑤ 우주 무드등",
-      "url": "https://www.tiktok.com/@kkulpicklog/video/7713580754189470997"
-    },
-    {
-      "id": "tiktok-6",
-      "platform": "틱톡",
-      "platform_key": "tiktok",
-      "kind": "숏폼 · 조회 93",
-      "title": "틱톡 ⑥ 5면 발난로",
-      "url": "https://www.tiktok.com/@kkulpicklog/video/7713581118074703124"
-    },
-    {
-      "id": "tiktok-7",
-      "platform": "틱톡",
-      "platform_key": "tiktok",
-      "kind": "숏폼 · 조회 132",
-      "title": "틱톡 ⑦ 유판 양털 캐시미어 이불",
-      "url": "https://www.tiktok.com/@kkulpicklog/video/7713734250155085076"
-    },
-    {
-      "id": "tiktok-8",
-      "platform": "틱톡",
-      "platform_key": "tiktok",
-      "kind": "숏폼 · 조회 78",
-      "title": "틱톡 ⑧ 데비하우스 미니 제습기",
-      "url": "https://www.tiktok.com/@kkulpicklog/video/7713734568192265493"
-    },
-    {
-      "id": "tiktok-9",
-      "platform": "틱톡",
-      "platform_key": "tiktok",
-      "kind": "숏폼 · 조회 0",
-      "title": "틱톡 ⑨ 쿠킨 2in1 샌드위치 와플메이커",
-      "url": "https://www.tiktok.com/@kkulpicklog/video/7713734862313770292"
-    },
-    {
-      "id": "shorts-10",
-      "platform": "유튜브 쇼츠",
-      "platform_key": "youtube",
-      "kind": "숏폼 · 조회 252 · 좋아요 0",
-      "title": "쇼츠 ⑩ 자동 회오리 머그컵",
-      "url": "https://youtube.com/shorts/X5qolCza0Rc"
-    },
-    {
-      "id": "shorts-11",
-      "platform": "유튜브 쇼츠",
-      "platform_key": "youtube",
-      "kind": "숏폼 · 조회 217 · 좋아요 0",
-      "title": "쇼츠 ⑪ 미니 실링기",
-      "url": "https://youtube.com/shorts/8b8c16R_HGk"
-    },
-    {
-      "id": "tiktok-10",
-      "platform": "틱톡",
-      "platform_key": "tiktok",
-      "kind": "숏폼 · 조회 75",
-      "title": "틱톡 ⑩ 회오리 머그컵",
-      "url": "https://www.tiktok.com/@kkulpicklog/video/7713971761879977236"
-    },
-    {
-      "id": "tiktok-11",
-      "platform": "틱톡",
-      "platform_key": "tiktok",
-      "kind": "숏폼 · 조회 72",
-      "title": "틱톡 ⑪ 미니 실링기",
-      "url": "https://www.tiktok.com/@kkulpicklog/video/7713972223018568981"
-    },
-    {
-      "id": "blog-12",
-      "platform": "네이버 블로그",
-      "platform_key": "blog",
-      "kind": "블로그 · 조회 0 · 공감 0 · 댓글 0",
-      "title": "차량용 무선 청소기 미스티코 BASIC",
-      "url": "https://blog.naver.com/beat1it/224499256633"
-    },
-    {
-      "id": "threads-12",
-      "platform": "스레드",
-      "platform_key": "threads",
-      "kind": "스레드 · 4타래+대댓글(링크)",
-      "title": "차량용 무선 청소기 미스티코 BASIC",
-      "url": "https://www.threads.com/@kkulpicklog/post/DgYl3YYE6k-"
-    },
-    {
-      "id": "shorts-12",
-      "platform": "유튜브 쇼츠",
-      "platform_key": "youtube",
-      "kind": "숏폼 · 조회 251 · 좋아요 0",
-      "title": "쇼츠 ⑫ 차량용 무선 청소기",
-      "url": "https://youtube.com/shorts/tYwdupPkcjI"
-    },
-    {
-      "id": "shorts-13",
-      "platform": "유튜브 쇼츠",
-      "platform_key": "youtube",
-      "kind": "숏폼 · 조회 8 · 좋아요 0",
-      "title": "쇼츠 ⑬ 자석 창문닦이",
-      "url": "https://youtube.com/shorts/MpawRgCZvY4"
-    },
-    {
-      "id": "tiktok-12",
-      "platform": "틱톡",
-      "platform_key": "tiktok",
-      "kind": "숏폼 · 조회 77 · 댓글 2",
-      "title": "틱톡 ⑫ 차량용 무선 청소기",
-      "url": "https://www.tiktok.com/@kkulpicklog/video/7714108181944749332"
-    },
-    {
-      "id": "tiktok-13",
-      "platform": "틱톡",
-      "platform_key": "tiktok",
-      "kind": "숏폼 · 조회 84 · 댓글 2",
-      "title": "틱톡 ⑬ 자석 창문닦이",
-      "url": "https://www.tiktok.com/@kkulpicklog/video/7714108400589655348"
-    }
-  ],
-  "affiliates": [
-    {
-      "product": "보본 1.7L 가습기",
-      "category": "가습기",
-      "platform": "네이버",
-      "platform_key": "naver",
-      "commission": 5,
-      "url": "https://naver.me/5MvikO1v"
-    },
-    {
-      "product": "주코 포그니 4L 가습기",
-      "category": "가습기",
-      "platform": "네이버",
-      "platform_key": "naver",
-      "commission": 18,
-      "url": "https://naver.me/551SAfcm"
-    },
-    {
-      "product": "에어메이드 2.0 가습기",
-      "category": "가습기",
-      "platform": "네이버",
-      "platform_key": "naver",
-      "commission": 10,
-      "url": "https://naver.me/Fhu9Xz9v"
-    },
-    {
-      "product": "듀플렉스 DP-AL50SH 가습기",
-      "category": "가습기",
-      "platform": "쿠팡",
-      "platform_key": "coupang",
-      "commission": 3,
-      "url": "https://link.coupang.com/a/i0MhvLcrZc"
-    },
-    {
-      "product": "한일의료기 HL-D205 전기요",
-      "category": "전기요·매트",
-      "platform": "쿠팡",
-      "platform_key": "coupang",
-      "commission": 3,
-      "url": "https://link.coupang.com/a/i0MiRfombs"
-    },
-    {
-      "product": "한일의료기 3만원대",
-      "category": "전기요·매트",
-      "platform": "네이버",
-      "platform_key": "naver",
-      "commission": null,
-      "url": "https://naver.me/FvTqMIc2"
-    },
-    {
-      "product": "비오닉 토퍼형 탄소매트",
-      "category": "전기요·매트",
-      "platform": "네이버",
-      "platform_key": "naver",
-      "commission": 33,
-      "url": "https://naver.me/Gi0SV4lE"
-    },
-    {
-      "product": "세타필 591ml",
-      "category": "스킨케어",
-      "platform": "쿠팡",
-      "platform_key": "coupang",
-      "commission": 3,
-      "url": "https://link.coupang.com/a/i0Mkhlz9RA"
-    },
-    {
-      "product": "세타필 591ml",
-      "category": "스킨케어",
-      "platform": "네이버",
-      "platform_key": "naver",
-      "commission": 10,
-      "url": "https://naver.me/xllN5mPF"
-    },
-    {
-      "product": "일리윤 350ml",
-      "category": "스킨케어",
-      "platform": "네이버",
-      "platform_key": "naver",
-      "commission": 8,
-      "url": "https://naver.me/FAAFKlQh"
-    },
-    {
-      "product": "모던 밍크 극세사 담요",
-      "category": "리빙",
-      "platform": "토스",
-      "platform_key": "toss",
-      "commission": 5,
-      "url": "https://toss.shopping/_m/lvS1E7Jw"
-    },
-    {
-      "product": "대우 욕실 PTC 온풍기",
-      "category": "욕실 난방",
-      "platform": "네이버",
-      "platform_key": "naver",
-      "commission": 16,
-      "url": "https://naver.me/GFsFXHNB"
-    },
-    {
-      "product": "바툼 욕실 온풍기 4.0",
-      "category": "욕실 난방",
-      "platform": "네이버",
-      "platform_key": "naver",
-      "commission": 23,
-      "url": "https://naver.me/5vJ8zmlR"
-    },
-    {
-      "product": "에어리어 A3 욕실난방기",
-      "category": "욕실 난방",
-      "platform": "네이버",
-      "platform_key": "naver",
-      "commission": 8,
-      "url": "https://naver.me/FsoZQEH1"
-    },
-    {
-      "product": "대우 DEH-K250B 욕실 온풍기",
-      "category": "욕실 난방",
-      "platform": "쿠팡",
-      "platform_key": "coupang",
-      "commission": 3,
-      "url": "https://link.coupang.com/a/i1wetsacYC"
-    },
-    {
-      "product": "어나더플래그 택배·배달 현관 코일매트 30×50(S)",
-      "category": "현관 매트",
-      "platform": "쿠팡",
-      "platform_key": "coupang",
-      "commission": 3,
-      "url": "https://link.coupang.com/a/i3ninhA8cu"
-    },
-    {
-      "product": "어나더플래그 택배·배달 현관 코일매트 60×90(L)",
-      "category": "현관 매트",
-      "platform": "쿠팡",
-      "platform_key": "coupang",
-      "commission": 3,
-      "url": "https://link.coupang.com/a/i3njGDE5AW"
-    },
-    {
-      "product": "월드그린 택배 놓는 곳 매트(초록) 40×30",
-      "category": "현관 매트",
-      "platform": "네이버",
-      "platform_key": "naver",
-      "commission": 5,
-      "url": "https://naver.me/574zhGDl"
-    },
-    {
-      "product": "보아르 슈즈쏙 신발 건조기 VET-127WH",
-      "category": "신발 건조",
-      "platform": "쿠팡",
-      "platform_key": "coupang",
-      "commission": 3,
-      "url": "https://link.coupang.com/a/i4Cbq45DFs"
-    },
-    {
-      "product": "아이리버 우주 무드등 4K ISV-100",
-      "category": "무드등",
-      "platform": "쿠팡",
-      "platform_key": "coupang",
-      "commission": 3,
-      "url": "https://link.coupang.com/a/i4CuYxxKuG"
-    },
-    {
-      "product": "야쿠다 접이식 5면 발난로 MT-PH-003",
-      "category": "발난로",
-      "platform": "쿠팡",
-      "platform_key": "coupang",
-      "commission": 3,
-      "url": "https://link.coupang.com/a/i4CKwOAPbU"
-    },
-    {
-      "product": "유판 양털 캐시미어 극세사 이불 150×200",
-      "category": "리빙",
-      "platform": "쿠팡",
-      "platform_key": "coupang",
-      "commission": 3,
-      "url": "https://link.coupang.com/a/i4OSxurfLE"
-    },
-    {
-      "product": "데비하우스 미니 제습기 DB-DH7 1.8L",
-      "category": "제습기",
-      "platform": "쿠팡",
-      "platform_key": "coupang",
-      "commission": 3,
-      "url": "https://link.coupang.com/a/i4OTBxiAcm"
-    },
-    {
-      "product": "쿠킨 2in1 샌드위치 와플메이커 KFW-JT300DCP",
-      "category": "주방가전",
-      "platform": "쿠팡",
-      "platform_key": "coupang",
-      "commission": 3,
-      "url": "https://link.coupang.com/a/i4OUtWKKZw"
-    },
-    {
-      "product": "펀타스틱 자동 회오리 마그네틱 머그컵 450ml (옐로우)",
-      "category": "주방",
-      "platform": "쿠팡",
-      "platform_key": "coupang",
-      "commission": 3,
-      "url": "https://link.coupang.com/a/i6p2u3nT0S"
-    },
-    {
-      "product": "퍼니홈 휴대용 충전식 밀봉 미니 실링기 TX007 (화이트)",
-      "category": "주방가전",
-      "platform": "쿠팡",
-      "platform_key": "coupang",
-      "commission": 3,
-      "url": "https://link.coupang.com/a/i6qafsNZGS"
-    },
-    {
-      "product": "미스티코 차량용 무선 청소기 BASIC (에어건+진공압축+공기주입) 그레이",
-      "category": "청소기",
-      "platform": "쿠팡",
-      "platform_key": "coupang",
-      "commission": 3,
-      "url": "https://link.coupang.com/a/i6vDNR6VNs"
-    },
-    {
-      "product": "노마인드 자석 창문닦이 5-25mm (1개, 브라운)",
-      "category": "청소용품",
-      "platform": "쿠팡",
-      "platform_key": "coupang",
-      "commission": 3,
-      "url": "https://link.coupang.com/a/i6vPuTkvuu"
-    }
-  ],
-  "channels": [
-    {
-      "name": "유튜브",
-      "handle": "@kkulpicklog",
-      "url": "https://www.youtube.com/@kkulpicklog",
-      "key": "youtube"
-    },
-    {
-      "name": "인스타그램",
-      "handle": "@kkulpick.log",
-      "url": "https://www.instagram.com/kkulpick.log/",
-      "key": "instagram"
-    },
-    {
-      "name": "스레드",
-      "handle": "@kkulpicklog",
-      "url": "https://www.threads.com/@kkulpicklog",
-      "key": "threads"
-    },
-    {
-      "name": "틱톡",
-      "handle": "@kkulpicklog",
-      "url": "https://www.tiktok.com/@kkulpicklog",
-      "key": "tiktok"
-    },
-    {
-      "name": "네이버 블로그",
-      "handle": "beat1it",
-      "url": "https://blog.naver.com/beat1it",
-      "key": "blog"
-    }
-  ],
-  "checklist": [
-    {
-      "id": "instagram-app-setup",
-      "task": "인스타 프로필 링크·댓글 고정 (폰 앱)",
-      "detail": "웹에서는 프로필 웹사이트 수정·댓글 고정이 막힘 — @kkulpick.log 앱 로그인 후 링크 입력, 릴스 7~11탄 첫 댓글 고정",
-      "urgent": false
-    },
-    {
-      "id": "coupang-verify",
-      "task": "쿠팡 파트너스 본인인증",
-      "detail": "기한 2026-12-06 (4일 남음)",
-      "urgent": true
-    },
-    {
-      "id": "youtube-verify",
-      "task": "유튜브 채널 6초 영상 인증",
-      "detail": "외부 링크 클릭·댓글 고정 활성화 (12-01 댓글 고정 시도 → 인증 요구로 막힘)",
-      "urgent": false
-    },
-    {
-      "id": "toss-login",
-      "task": "토스 쉐어링크 실적 조회 로그인",
-      "detail": "로그인 풀림 확인(12-02) — 휴대폰 본인인증으로 다시 로그인 필요",
-      "urgent": false
-    }
+  {
+   "id": "coupang_total",
+   "label": "누적 수익",
+   "value": "357",
+   "unit": "원",
+   "sub": "최근 90일 확정 · 12-01 조회값",
+   "tone": "plain"
+  },
+  {
+   "id": "channel_views",
+   "label": "공개 채널 누적 조회",
+   "value": "4,307",
+   "unit": "회",
+   "sub": "숏폼 4,211(쇼츠 약 2,700 · 틱톡 1,273 · 릴스 238) · 스레드 67(30일) · 블로그 29",
+   "tone": "gold"
+  }
+ ],
+ "coupang": {
+  "label": "쿠팡 파트너스 · 최근 30일(11.02~12.01) 12-02 조회 / 90일은 12-01 조회값",
+  "current": 11900,
+  "target": 150000,
+  "percent": 7.9,
+  "currency": "원",
+  "rows": [
+   {
+    "label": "최근 30일 (11.02~12.01)",
+    "value": "클릭 19 · 구매 0건 · 0원"
+   },
+   {
+    "label": "최근 30일 수익",
+    "value": "0원 · 전환율 0.00%"
+   },
+   {
+    "label": "전일 대비",
+    "value": "클릭 14 → 19 (+5, 11-30분 신규 유입) · 구매 0 (11-01 구매가 창 밖으로)"
+   },
+   {
+    "label": "최근 90일 (09.03~11.30)",
+    "value": "클릭 14 · 구매 1건 · 11,900원 (12-01 조회값)"
+   },
+   {
+    "label": "최근 90일 수익",
+    "value": "357원 · 전환율 7.14% (12-01 조회값)"
+   },
+   {
+    "label": "12-02 조회 메모",
+    "value": "90일 구간 재조회 실패 (날짜 선택기에서 09.03 선택이 반영되지 않음)"
+   },
+   {
+    "label": "목표 금액",
+    "value": "150,000원"
+   },
+   {
+    "label": "남은 금액",
+    "value": "138,100원 (90일 기준)"
+   }
   ]
+ },
+ "platform_status": [
+  {
+   "name": "쿠팡 파트너스",
+   "state": "가동 중",
+   "detail": "30일(11.02~12.01) 클릭 19·구매 0·0원 (12-02 조회) / 90일(09.03~11.30) 클릭 14·구매 1·11,900원·수익 357원(12-01 조회값) · 본인인증 기한 2026-12-06(D-4)",
+   "state_key": "active"
+  },
+  {
+   "name": "네이버 쇼핑 커넥트",
+   "state": "개설 완료",
+   "detail": "최근 30일(11.02~12.01) 클릭 32 · 상품주문 0건 · 판매 0원 · 예상수익 0원 (12-02 조회, 전일과 동일)",
+   "state_key": "ready"
+  },
+  {
+   "name": "토스 쉐어링크",
+   "state": "미확인",
+   "detail": "로그인 풀림(12-02 비로그인 확인) — 휴대폰 본인인증 로그인 필요, 실적 미확인",
+   "state_key": ""
+  },
+  {
+   "name": "유튜브 쇼츠",
+   "state": "운영 중",
+   "detail": "13편 · 구독자 1명 · 조회 약 2,700 (③ 1.2천·410·252·251(12탄)·217·189·136·27·8(13탄)·6·4·1·0) · 12탄 251·13탄 8 · 좋아요 매트1·무드등1",
+   "state_key": "ready"
+  },
+  {
+   "name": "인스타그램 릴스",
+   "state": "운영 중(새 계정)",
+   "detail": "@kkulpick.log · 릴스 7편(7~13탄) · 조회 합 238 (13탄 22·12탄 20·11탄 105·10탄 14·9탄 40·8탄 20·7탄 17) · 팔로워 0 · 포스트 페이지엔 조회수 미표시, 릴스 탭에서만 보임",
+   "state_key": "ready"
+  },
+  {
+   "name": "스레드",
+   "state": "운영 중",
+   "detail": "12편 · 팔로워 0명 · 최근 30일 조회 67 · 조회한 사람 36 · 반응 0 · 최신글 12탄",
+   "state_key": "ready"
+  },
+  {
+   "name": "틱톡",
+   "state": "운영 중",
+   "detail": "13편 · 팔로워 2·좋아요 10 · 조회 합 1,273 (3탄 271·7탄 132·2탄 121·4탄 94·5·6탄 93·13탄 84·1탄 83·8탄 78·12탄 77·10탄 75·11탄 72·9탄 0)",
+   "state_key": "ready"
+  },
+  {
+   "name": "네이버 블로그",
+   "state": "운영 중",
+   "detail": "4편 · 누적 조회 29(가습기 8·보습로션 18·온풍기 3·청소기 0) · 12-01~02 신규 조회 0 · 공감 0",
+   "state_key": "ready"
+  }
+ ],
+ "content_mix": [
+  {
+   "label": "블로그",
+   "value": 5,
+   "color": "#3BC48C"
+  },
+  {
+   "label": "스레드",
+   "value": 13,
+   "color": "#B47BFF"
+  },
+  {
+   "label": "숏폼 (쇼츠·릴스·틱톡)",
+   "value": 39,
+   "color": "#E8B33C"
+  }
+ ],
+ "contents": [
+  {
+   "id": "blog-1",
+   "platform": "네이버 블로그",
+   "platform_key": "blog",
+   "kind": "블로그 · 조회 8 · 공감 0 · 댓글 0",
+   "title": "가열식 가습기 비교",
+   "url": "https://blog.naver.com/beat1it/224494532329"
+  },
+  {
+   "id": "blog-2",
+   "platform": "네이버 블로그",
+   "platform_key": "blog",
+   "kind": "블로그 · 조회 18 · 공감 0 · 댓글 0",
+   "title": "보습로션 비교",
+   "url": "https://blog.naver.com/beat1it/224494808961"
+  },
+  {
+   "id": "blog-3",
+   "platform": "네이버 블로그",
+   "platform_key": "blog",
+   "kind": "블로그 · 조회 3 · 공감 0 · 댓글 1",
+   "title": "욕실 온풍기 비교",
+   "url": "https://blog.naver.com/beat1it/224495882125"
+  },
+  {
+   "id": "threads-1",
+   "platform": "스레드",
+   "platform_key": "threads",
+   "kind": "스레드 · 조회수 미표시(30일 합 67)",
+   "title": "가열식 가습기",
+   "url": "https://www.threads.com/@kkulpicklog/post/DgPN2oLnx8j"
+  },
+  {
+   "id": "threads-2",
+   "platform": "스레드",
+   "platform_key": "threads",
+   "kind": "스레드 · 조회수 미표시(30일 합 67)",
+   "title": "난방비 · 전기요",
+   "url": "https://www.threads.com/@kkulpicklog/post/DgPOWbwHyXV"
+  },
+  {
+   "id": "threads-3",
+   "platform": "스레드",
+   "platform_key": "threads",
+   "kind": "스레드 · 조회수 미표시(30일 합 67)",
+   "title": "욕실 온풍기 기준·가격",
+   "url": "https://www.threads.com/@kkulpicklog/post/DgRgyLrn0v8"
+  },
+  {
+   "id": "threads-4",
+   "platform": "스레드",
+   "platform_key": "threads",
+   "kind": "스레드 · 조회수 미표시(30일 합 67)",
+   "title": "욕실 온풍기 40분·가구원 전기요금",
+   "url": "https://www.threads.com/@kkulpicklog/post/DgRhHaAHyTC"
+  },
+  {
+   "id": "threads-5",
+   "platform": "스레드",
+   "platform_key": "threads",
+   "kind": "스레드 · 조회수 미표시(30일 합 67)",
+   "title": "택배·배달 현관 매트",
+   "url": "https://www.threads.com/@kkulpicklog/post/DgUAPqRn24u"
+  },
+  {
+   "id": "threads-6",
+   "platform": "스레드",
+   "platform_key": "threads",
+   "kind": "스레드 · 조회수 미표시(30일 합 67)",
+   "title": "신발 건조기",
+   "url": "https://www.threads.com/@kkulpicklog/post/DgU7IhUnyi8"
+  },
+  {
+   "id": "threads-7",
+   "platform": "스레드",
+   "platform_key": "threads",
+   "kind": "스레드 · 조회수 미표시(30일 합 67)",
+   "title": "우주 무드등",
+   "url": "https://www.threads.com/@kkulpicklog/post/DgU7RpRn7SQ"
+  },
+  {
+   "id": "threads-8",
+   "platform": "스레드",
+   "platform_key": "threads",
+   "kind": "스레드 · 조회수 미표시(30일 합 67)",
+   "title": "5면 발난로",
+   "url": "https://www.threads.com/@kkulpicklog/post/DgU7b_En1e4"
+  },
+  {
+   "id": "threads-9",
+   "platform": "스레드",
+   "platform_key": "threads",
+   "kind": "스레드 · 조회수 미표시(30일 합 67)",
+   "title": "유판 양털 캐시미어 이불",
+   "url": "https://www.threads.com/@kkulpicklog/post/DgV90IXE4wL"
+  },
+  {
+   "id": "threads-10",
+   "platform": "스레드",
+   "platform_key": "threads",
+   "kind": "스레드 · 조회수 미표시(30일 합 67)",
+   "title": "데비하우스 미니 제습기",
+   "url": "https://www.threads.com/@kkulpicklog/post/DgV99joE-La"
+  },
+  {
+   "id": "threads-11",
+   "platform": "스레드",
+   "platform_key": "threads",
+   "kind": "스레드 · 조회수 미표시(30일 합 67)",
+   "title": "쿠킨 2in1 샌드위치 와플메이커",
+   "url": "https://www.threads.com/@kkulpicklog/post/DgV-GfwE2wR"
+  },
+  {
+   "id": "shorts-1",
+   "platform": "유튜브 쇼츠",
+   "platform_key": "youtube",
+   "kind": "숏폼 · 조회 27 · 좋아요 0",
+   "title": "쇼츠 ①",
+   "url": "https://youtube.com/shorts/Ggiqw7aAhE4"
+  },
+  {
+   "id": "shorts-2",
+   "platform": "유튜브 쇼츠",
+   "platform_key": "youtube",
+   "kind": "숏폼 · 조회 136 · 좋아요 0",
+   "title": "쇼츠 ② 욕실 온풍기",
+   "url": "https://youtube.com/shorts/VcWFSjK7_G0"
+  },
+  {
+   "id": "shorts-3",
+   "platform": "유튜브 쇼츠",
+   "platform_key": "youtube",
+   "kind": "숏폼 · 조회 약 1.2천 · 좋아요 0",
+   "title": "쇼츠 ③ 택배·배달 현관 매트",
+   "url": "https://youtube.com/shorts/THLWJrGJRxE"
+  },
+  {
+   "id": "shorts-4",
+   "platform": "유튜브 쇼츠",
+   "platform_key": "youtube",
+   "kind": "숏폼 · 조회 189 · 좋아요 0",
+   "title": "쇼츠 ④ 신발 건조기",
+   "url": "https://youtube.com/shorts/LN36xRK42_8"
+  },
+  {
+   "id": "shorts-5",
+   "platform": "유튜브 쇼츠",
+   "platform_key": "youtube",
+   "kind": "숏폼 · 조회 410 · 좋아요 0",
+   "title": "쇼츠 ⑤ 우주 무드등",
+   "url": "https://youtube.com/shorts/0s6Z4-9mq-k"
+  },
+  {
+   "id": "shorts-6",
+   "platform": "유튜브 쇼츠",
+   "platform_key": "youtube",
+   "kind": "숏폼 · 조회 0 · 좋아요 0",
+   "title": "쇼츠 ⑥ 5면 발난로",
+   "url": "https://youtube.com/shorts/pnTQwHssQ9I"
+  },
+  {
+   "id": "shorts-7",
+   "platform": "유튜브 쇼츠",
+   "platform_key": "youtube",
+   "kind": "숏폼 · 조회 6 · 좋아요 0",
+   "title": "쇼츠 ⑦ 유판 양털 캐시미어 이불",
+   "url": "https://youtube.com/shorts/R5EGqiGV-ew"
+  },
+  {
+   "id": "shorts-8",
+   "platform": "유튜브 쇼츠",
+   "platform_key": "youtube",
+   "kind": "숏폼 · 조회 1 · 좋아요 0",
+   "title": "쇼츠 ⑧ 데비하우스 미니 제습기",
+   "url": "https://youtube.com/shorts/1RRinx-ziu4"
+  },
+  {
+   "id": "shorts-9",
+   "platform": "유튜브 쇼츠",
+   "platform_key": "youtube",
+   "kind": "숏폼 · 조회 4 · 좋아요 0",
+   "title": "쇼츠 ⑨ 쿠킨 2in1 샌드위치 와플메이커",
+   "url": "https://youtube.com/shorts/gwZjLRO1p6U"
+  },
+  {
+   "id": "reels-1",
+   "platform": "인스타그램 릴스",
+   "platform_key": "instagram",
+   "kind": "릴스 · 비활성화(이전 계정 영구 정지 — 수치 확인 불가)",
+   "title": "릴스 ①",
+   "url": "https://www.instagram.com/reel/DgPPiLQzJyU/"
+  },
+  {
+   "id": "reels-2",
+   "platform": "인스타그램 릴스",
+   "platform_key": "instagram",
+   "kind": "릴스 · 비활성화(이전 계정 영구 정지 — 수치 확인 불가)",
+   "title": "릴스 ② 욕실 온풍기",
+   "url": "https://www.instagram.com/reels/DgRh6lJzm9A/"
+  },
+  {
+   "id": "reels-3",
+   "platform": "인스타그램 릴스",
+   "platform_key": "instagram",
+   "kind": "릴스 · 비활성화(이전 계정 영구 정지 — 수치 확인 불가)",
+   "title": "릴스 ③ 택배·배달 현관 매트",
+   "url": "https://www.instagram.com/reel/DgT_efbT0XC/"
+  },
+  {
+   "id": "reels-4",
+   "platform": "인스타그램 릴스",
+   "platform_key": "instagram",
+   "kind": "릴스 · 비활성화(이전 계정 영구 정지 — 수치 확인 불가)",
+   "title": "릴스 ④ 신발 건조기",
+   "url": "https://www.instagram.com/reel/DgU45Q5zbm0/"
+  },
+  {
+   "id": "reels-5",
+   "platform": "인스타그램 릴스",
+   "platform_key": "instagram",
+   "kind": "릴스 · 비활성화(이전 계정 영구 정지 — 수치 확인 불가)",
+   "title": "릴스 ⑤ 우주 무드등",
+   "url": "https://www.instagram.com/reel/DgU5Qt9TF8V/"
+  },
+  {
+   "id": "reels-6",
+   "platform": "인스타그램 릴스",
+   "platform_key": "instagram",
+   "kind": "릴스 · 비활성화(이전 계정 영구 정지 — 수치 확인 불가)",
+   "title": "릴스 ⑥ 5면 발난로",
+   "url": "https://www.instagram.com/reel/DgU5ln0Tjmn/"
+  },
+  {
+   "id": "reels-7",
+   "platform": "인스타그램 릴스",
+   "platform_key": "instagram",
+   "kind": "릴스 · 조회 17",
+   "title": "릴스 ⑦ 유판 양털 이불",
+   "url": "https://www.instagram.com/p/DgYpChkBJLS/"
+  },
+  {
+   "id": "reels-8",
+   "platform": "인스타그램 릴스",
+   "platform_key": "instagram",
+   "kind": "릴스 · 조회 20",
+   "title": "릴스 ⑧ 미니 제습기",
+   "url": "https://www.instagram.com/p/DgYpbWvh2LC/"
+  },
+  {
+   "id": "reels-9",
+   "platform": "인스타그램 릴스",
+   "platform_key": "instagram",
+   "kind": "릴스 · 조회 40",
+   "title": "릴스 ⑨ 와플메이커",
+   "url": "https://www.instagram.com/p/DgYpw8shVHP/"
+  },
+  {
+   "id": "reels-10",
+   "platform": "인스타그램 릴스",
+   "platform_key": "instagram",
+   "kind": "릴스 · 조회 14",
+   "title": "릴스 ⑩ 회오리 머그컵",
+   "url": "https://www.instagram.com/p/DgYqIIQBaZV/"
+  },
+  {
+   "id": "reels-11",
+   "platform": "인스타그램 릴스",
+   "platform_key": "instagram",
+   "kind": "릴스 · 조회 105",
+   "title": "릴스 ⑪ 미니 실링기",
+   "url": "https://www.instagram.com/p/DgYqd5Lhq__/"
+  },
+  {
+   "id": "reels-12",
+   "platform": "인스타그램 릴스",
+   "platform_key": "instagram",
+   "kind": "릴스 · 조회 20",
+   "title": "릴스 ⑫ 차량용 무선 청소기",
+   "url": "https://www.instagram.com/p/DgYxyjqhP1w/"
+  },
+  {
+   "id": "reels-13",
+   "platform": "인스타그램 릴스",
+   "platform_key": "instagram",
+   "kind": "릴스 · 조회 22",
+   "title": "릴스 ⑬ 자석 창문닦이",
+   "url": "https://www.instagram.com/p/DgY0uEmBmHv/"
+  },
+  {
+   "id": "tiktok-1",
+   "platform": "틱톡",
+   "platform_key": "tiktok",
+   "kind": "숏폼 · 조회 83",
+   "title": "틱톡 ①",
+   "url": "https://www.tiktok.com/@kkulpicklog/video/7712765628578286854"
+  },
+  {
+   "id": "tiktok-2",
+   "platform": "틱톡",
+   "platform_key": "tiktok",
+   "kind": "숏폼 · 조회 121",
+   "title": "틱톡 ② 욕실 온풍기",
+   "url": "https://www.tiktok.com/@kkulpicklog/video/7713094932352896277"
+  },
+  {
+   "id": "tiktok-3",
+   "platform": "틱톡",
+   "platform_key": "tiktok",
+   "kind": "숏폼 · 조회 271",
+   "title": "틱톡 ③ 택배·배달 현관 매트",
+   "url": "https://www.tiktok.com/@kkulpicklog/video/7713449536353586452"
+  },
+  {
+   "id": "tiktok-4",
+   "platform": "틱톡",
+   "platform_key": "tiktok",
+   "kind": "숏폼 · 조회 94",
+   "title": "틱톡 ④ 신발 건조기",
+   "url": "https://www.tiktok.com/@kkulpicklog/video/7713580161668664597"
+  },
+  {
+   "id": "tiktok-5",
+   "platform": "틱톡",
+   "platform_key": "tiktok",
+   "kind": "숏폼 · 조회 93",
+   "title": "틱톡 ⑤ 우주 무드등",
+   "url": "https://www.tiktok.com/@kkulpicklog/video/7713580754189470997"
+  },
+  {
+   "id": "tiktok-6",
+   "platform": "틱톡",
+   "platform_key": "tiktok",
+   "kind": "숏폼 · 조회 93",
+   "title": "틱톡 ⑥ 5면 발난로",
+   "url": "https://www.tiktok.com/@kkulpicklog/video/7713581118074703124"
+  },
+  {
+   "id": "tiktok-7",
+   "platform": "틱톡",
+   "platform_key": "tiktok",
+   "kind": "숏폼 · 조회 132",
+   "title": "틱톡 ⑦ 유판 양털 캐시미어 이불",
+   "url": "https://www.tiktok.com/@kkulpicklog/video/7713734250155085076"
+  },
+  {
+   "id": "tiktok-8",
+   "platform": "틱톡",
+   "platform_key": "tiktok",
+   "kind": "숏폼 · 조회 78",
+   "title": "틱톡 ⑧ 데비하우스 미니 제습기",
+   "url": "https://www.tiktok.com/@kkulpicklog/video/7713734568192265493"
+  },
+  {
+   "id": "tiktok-9",
+   "platform": "틱톡",
+   "platform_key": "tiktok",
+   "kind": "숏폼 · 조회 0",
+   "title": "틱톡 ⑨ 쿠킨 2in1 샌드위치 와플메이커",
+   "url": "https://www.tiktok.com/@kkulpicklog/video/7713734862313770292"
+  },
+  {
+   "id": "shorts-10",
+   "platform": "유튜브 쇼츠",
+   "platform_key": "youtube",
+   "kind": "숏폼 · 조회 252 · 좋아요 0",
+   "title": "쇼츠 ⑩ 자동 회오리 머그컵",
+   "url": "https://youtube.com/shorts/X5qolCza0Rc"
+  },
+  {
+   "id": "shorts-11",
+   "platform": "유튜브 쇼츠",
+   "platform_key": "youtube",
+   "kind": "숏폼 · 조회 217 · 좋아요 0",
+   "title": "쇼츠 ⑪ 미니 실링기",
+   "url": "https://youtube.com/shorts/8b8c16R_HGk"
+  },
+  {
+   "id": "tiktok-10",
+   "platform": "틱톡",
+   "platform_key": "tiktok",
+   "kind": "숏폼 · 조회 75",
+   "title": "틱톡 ⑩ 회오리 머그컵",
+   "url": "https://www.tiktok.com/@kkulpicklog/video/7713971761879977236"
+  },
+  {
+   "id": "tiktok-11",
+   "platform": "틱톡",
+   "platform_key": "tiktok",
+   "kind": "숏폼 · 조회 72",
+   "title": "틱톡 ⑪ 미니 실링기",
+   "url": "https://www.tiktok.com/@kkulpicklog/video/7713972223018568981"
+  },
+  {
+   "id": "blog-12",
+   "platform": "네이버 블로그",
+   "platform_key": "blog",
+   "kind": "블로그 · 조회 0 · 공감 0 · 댓글 0",
+   "title": "차량용 무선 청소기 미스티코 BASIC",
+   "url": "https://blog.naver.com/beat1it/224499256633"
+  },
+  {
+   "id": "threads-12",
+   "platform": "스레드",
+   "platform_key": "threads",
+   "kind": "스레드 · 4타래+대댓글(링크)",
+   "title": "차량용 무선 청소기 미스티코 BASIC",
+   "url": "https://www.threads.com/@kkulpicklog/post/DgYl3YYE6k-"
+  },
+  {
+   "id": "shorts-12",
+   "platform": "유튜브 쇼츠",
+   "platform_key": "youtube",
+   "kind": "숏폼 · 조회 251 · 좋아요 0",
+   "title": "쇼츠 ⑫ 차량용 무선 청소기",
+   "url": "https://youtube.com/shorts/tYwdupPkcjI"
+  },
+  {
+   "id": "shorts-13",
+   "platform": "유튜브 쇼츠",
+   "platform_key": "youtube",
+   "kind": "숏폼 · 조회 8 · 좋아요 0",
+   "title": "쇼츠 ⑬ 자석 창문닦이",
+   "url": "https://youtube.com/shorts/MpawRgCZvY4"
+  },
+  {
+   "id": "tiktok-12",
+   "platform": "틱톡",
+   "platform_key": "tiktok",
+   "kind": "숏폼 · 조회 77 · 댓글 2",
+   "title": "틱톡 ⑫ 차량용 무선 청소기",
+   "url": "https://www.tiktok.com/@kkulpicklog/video/7714108181944749332"
+  },
+  {
+   "id": "tiktok-13",
+   "platform": "틱톡",
+   "platform_key": "tiktok",
+   "kind": "숏폼 · 조회 84 · 댓글 2",
+   "title": "틱톡 ⑬ 자석 창문닦이",
+   "url": "https://www.tiktok.com/@kkulpicklog/video/7714108400589655348"
+  },
+  {
+   "id": "blog-14",
+   "platform": "네이버 블로그",
+   "platform_key": "blog",
+   "kind": "블로그 · 링크 검증 완료",
+   "title": "블로그 ⑭ 셔츠 주름 스팀다리미",
+   "url": "https://blog.naver.com/beat1it/224500781657"
+  },
+  {
+   "id": "threads-14",
+   "platform": "스레드",
+   "platform_key": "threads",
+   "kind": "스레드 · 4타래+링크 답글",
+   "title": "스레드 ⑭ 셔츠 주름 스팀다리미",
+   "url": "https://www.threads.com/@kkulpicklog/post/DgbQ3psn7wH"
+  }
+ ],
+ "affiliates": [
+  {
+   "product": "보본 1.7L 가습기",
+   "category": "가습기",
+   "platform": "네이버",
+   "platform_key": "naver",
+   "commission": 5,
+   "url": "https://naver.me/5MvikO1v"
+  },
+  {
+   "product": "주코 포그니 4L 가습기",
+   "category": "가습기",
+   "platform": "네이버",
+   "platform_key": "naver",
+   "commission": 18,
+   "url": "https://naver.me/551SAfcm"
+  },
+  {
+   "product": "에어메이드 2.0 가습기",
+   "category": "가습기",
+   "platform": "네이버",
+   "platform_key": "naver",
+   "commission": 10,
+   "url": "https://naver.me/Fhu9Xz9v"
+  },
+  {
+   "product": "듀플렉스 DP-AL50SH 가습기",
+   "category": "가습기",
+   "platform": "쿠팡",
+   "platform_key": "coupang",
+   "commission": 3,
+   "url": "https://link.coupang.com/a/i0MhvLcrZc"
+  },
+  {
+   "product": "한일의료기 HL-D205 전기요",
+   "category": "전기요·매트",
+   "platform": "쿠팡",
+   "platform_key": "coupang",
+   "commission": 3,
+   "url": "https://link.coupang.com/a/i0MiRfombs"
+  },
+  {
+   "product": "한일의료기 3만원대",
+   "category": "전기요·매트",
+   "platform": "네이버",
+   "platform_key": "naver",
+   "commission": null,
+   "url": "https://naver.me/FvTqMIc2"
+  },
+  {
+   "product": "비오닉 토퍼형 탄소매트",
+   "category": "전기요·매트",
+   "platform": "네이버",
+   "platform_key": "naver",
+   "commission": 33,
+   "url": "https://naver.me/Gi0SV4lE"
+  },
+  {
+   "product": "세타필 591ml",
+   "category": "스킨케어",
+   "platform": "쿠팡",
+   "platform_key": "coupang",
+   "commission": 3,
+   "url": "https://link.coupang.com/a/i0Mkhlz9RA"
+  },
+  {
+   "product": "세타필 591ml",
+   "category": "스킨케어",
+   "platform": "네이버",
+   "platform_key": "naver",
+   "commission": 10,
+   "url": "https://naver.me/xllN5mPF"
+  },
+  {
+   "product": "일리윤 350ml",
+   "category": "스킨케어",
+   "platform": "네이버",
+   "platform_key": "naver",
+   "commission": 8,
+   "url": "https://naver.me/FAAFKlQh"
+  },
+  {
+   "product": "모던 밍크 극세사 담요",
+   "category": "리빙",
+   "platform": "토스",
+   "platform_key": "toss",
+   "commission": 5,
+   "url": "https://toss.shopping/_m/lvS1E7Jw"
+  },
+  {
+   "product": "대우 욕실 PTC 온풍기",
+   "category": "욕실 난방",
+   "platform": "네이버",
+   "platform_key": "naver",
+   "commission": 16,
+   "url": "https://naver.me/GFsFXHNB"
+  },
+  {
+   "product": "바툼 욕실 온풍기 4.0",
+   "category": "욕실 난방",
+   "platform": "네이버",
+   "platform_key": "naver",
+   "commission": 23,
+   "url": "https://naver.me/5vJ8zmlR"
+  },
+  {
+   "product": "에어리어 A3 욕실난방기",
+   "category": "욕실 난방",
+   "platform": "네이버",
+   "platform_key": "naver",
+   "commission": 8,
+   "url": "https://naver.me/FsoZQEH1"
+  },
+  {
+   "product": "대우 DEH-K250B 욕실 온풍기",
+   "category": "욕실 난방",
+   "platform": "쿠팡",
+   "platform_key": "coupang",
+   "commission": 3,
+   "url": "https://link.coupang.com/a/i1wetsacYC"
+  },
+  {
+   "product": "어나더플래그 택배·배달 현관 코일매트 30×50(S)",
+   "category": "현관 매트",
+   "platform": "쿠팡",
+   "platform_key": "coupang",
+   "commission": 3,
+   "url": "https://link.coupang.com/a/i3ninhA8cu"
+  },
+  {
+   "product": "어나더플래그 택배·배달 현관 코일매트 60×90(L)",
+   "category": "현관 매트",
+   "platform": "쿠팡",
+   "platform_key": "coupang",
+   "commission": 3,
+   "url": "https://link.coupang.com/a/i3njGDE5AW"
+  },
+  {
+   "product": "월드그린 택배 놓는 곳 매트(초록) 40×30",
+   "category": "현관 매트",
+   "platform": "네이버",
+   "platform_key": "naver",
+   "commission": 5,
+   "url": "https://naver.me/574zhGDl"
+  },
+  {
+   "product": "보아르 슈즈쏙 신발 건조기 VET-127WH",
+   "category": "신발 건조",
+   "platform": "쿠팡",
+   "platform_key": "coupang",
+   "commission": 3,
+   "url": "https://link.coupang.com/a/i4Cbq45DFs"
+  },
+  {
+   "product": "아이리버 우주 무드등 4K ISV-100",
+   "category": "무드등",
+   "platform": "쿠팡",
+   "platform_key": "coupang",
+   "commission": 3,
+   "url": "https://link.coupang.com/a/i4CuYxxKuG"
+  },
+  {
+   "product": "야쿠다 접이식 5면 발난로 MT-PH-003",
+   "category": "발난로",
+   "platform": "쿠팡",
+   "platform_key": "coupang",
+   "commission": 3,
+   "url": "https://link.coupang.com/a/i4CKwOAPbU"
+  },
+  {
+   "product": "유판 양털 캐시미어 극세사 이불 150×200",
+   "category": "리빙",
+   "platform": "쿠팡",
+   "platform_key": "coupang",
+   "commission": 3,
+   "url": "https://link.coupang.com/a/i4OSxurfLE"
+  },
+  {
+   "product": "데비하우스 미니 제습기 DB-DH7 1.8L",
+   "category": "제습기",
+   "platform": "쿠팡",
+   "platform_key": "coupang",
+   "commission": 3,
+   "url": "https://link.coupang.com/a/i4OTBxiAcm"
+  },
+  {
+   "product": "쿠킨 2in1 샌드위치 와플메이커 KFW-JT300DCP",
+   "category": "주방가전",
+   "platform": "쿠팡",
+   "platform_key": "coupang",
+   "commission": 3,
+   "url": "https://link.coupang.com/a/i4OUtWKKZw"
+  },
+  {
+   "product": "펀타스틱 자동 회오리 마그네틱 머그컵 450ml (옐로우)",
+   "category": "주방",
+   "platform": "쿠팡",
+   "platform_key": "coupang",
+   "commission": 3,
+   "url": "https://link.coupang.com/a/i6p2u3nT0S"
+  },
+  {
+   "product": "퍼니홈 휴대용 충전식 밀봉 미니 실링기 TX007 (화이트)",
+   "category": "주방가전",
+   "platform": "쿠팡",
+   "platform_key": "coupang",
+   "commission": 3,
+   "url": "https://link.coupang.com/a/i6qafsNZGS"
+  },
+  {
+   "product": "미스티코 차량용 무선 청소기 BASIC (에어건+진공압축+공기주입) 그레이",
+   "category": "청소기",
+   "platform": "쿠팡",
+   "platform_key": "coupang",
+   "commission": 3,
+   "url": "https://link.coupang.com/a/i6vDNR6VNs"
+  },
+  {
+   "product": "노마인드 자석 창문닦이 5-25mm (1개, 브라운)",
+   "category": "청소용품",
+   "platform": "쿠팡",
+   "platform_key": "coupang",
+   "commission": 3,
+   "url": "https://link.coupang.com/a/i6vPuTkvuu"
+  },
+  {
+   "product": "필립스 핸디형 스팀다리미 1000 시리즈 STH1000/10 (혼합색상)",
+   "category": "생활가전",
+   "platform": "쿠팡",
+   "platform_key": "coupang",
+   "commission": 3,
+   "url": "https://link.coupang.com/a/i8GZqMA6lE"
+  }
+ ],
+ "channels": [
+  {
+   "name": "유튜브",
+   "handle": "@kkulpicklog",
+   "url": "https://www.youtube.com/@kkulpicklog",
+   "key": "youtube"
+  },
+  {
+   "name": "인스타그램",
+   "handle": "@kkulpick.log",
+   "url": "https://www.instagram.com/kkulpick.log/",
+   "key": "instagram"
+  },
+  {
+   "name": "스레드",
+   "handle": "@kkulpicklog",
+   "url": "https://www.threads.com/@kkulpicklog",
+   "key": "threads"
+  },
+  {
+   "name": "틱톡",
+   "handle": "@kkulpicklog",
+   "url": "https://www.tiktok.com/@kkulpicklog",
+   "key": "tiktok"
+  },
+  {
+   "name": "네이버 블로그",
+   "handle": "beat1it",
+   "url": "https://blog.naver.com/beat1it",
+   "key": "blog"
+  }
+ ],
+ "checklist": [
+  {
+   "id": "instagram-app-setup",
+   "task": "인스타 프로필 링크·댓글 고정 (폰 앱)",
+   "detail": "웹에서는 프로필 웹사이트 수정·댓글 고정이 막힘 — @kkulpick.log 앱 로그인 후 링크 입력, 릴스 7~11탄 첫 댓글 고정",
+   "urgent": false
+  },
+  {
+   "id": "coupang-verify",
+   "task": "쿠팡 파트너스 본인인증",
+   "detail": "기한 2026-12-06 (4일 남음)",
+   "urgent": true
+  },
+  {
+   "id": "youtube-verify",
+   "task": "유튜브 채널 6초 영상 인증",
+   "detail": "외부 링크 클릭·댓글 고정 활성화 (12-01 댓글 고정 시도 → 인증 요구로 막힘)",
+   "urgent": false
+  },
+  {
+   "id": "toss-login",
+   "task": "토스 쉐어링크 실적 조회 로그인",
+   "detail": "로그인 풀림 확인(12-02) — 휴대폰 본인인증으로 다시 로그인 필요",
+   "urgent": false
+  }
+ ]
 }
