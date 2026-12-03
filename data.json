@@ -621,7 +621,7 @@
    "id": "youtube-15",
    "platform": "유튜브 쇼츠",
    "platform_key": "youtube",
-   "kind": "숏폼 · 업로드 중(공개 대기) · 첫 댓글 대기",
+   "kind": "숏폼 · 업로드 완료·YouTube 처리 대기(공개 예약)",
    "title": "쇼츠 ⑮ 연말 홈파티 에어프라이어",
    "url": "https://youtube.com/shorts/ZP_V8-zETUU"
   },
