@@ -8,15 +8,15 @@
  "meta": {
   "updated_at": "2026-12-03",
   "updated_label": "2026년 12월 3일 기준",
-  "note": "2026-12-03 07:45 갱신. 쿠팡 파트너스 90일(09.05~12.02) 클릭 32·구매 2건·47,810원·수익 1,435원 — 12-01(클릭14·구매1·11,900원) 대비 두 번째 구매 1건(약 35,910원·수수료 1,078원, 3% 상품)이 추가됐다. 최근 30일(11.03~12.02) 클릭 26·구매 0. 채널: 유튜브 13편 조회 약 2,747(14탄은 21시간째 '동영상 처리 중'으로 미게시·첫 댓글 없음), 틱톡 13편 합 1,294(14탄 미게시), 스레드 14편·최근 30일 조회 74, 블로그 5편 공개(조회수는 네이버 로그인 필요로 미확인), 인스타 @kkulpick.log는 웹에서 사람 확인(accounts/suspended) 화면이 떠 미확인. 네이버 쇼핑 커넥트·토스 쉐어링크는 인증 필요로 미확인(직전 확인값 유지 표기). 네이버 쇼핑 커넥트 수수료 12-01자 변경 반영: 대우 욕실 PTC 온풍기 16%→5%, 바툼 욕실 온풍기 4.0 23%→18%."
+  "note": "2026-12-03 11:58 갱신. 14탄(필립스 핸디형 스팀다리미 STH1000/10) 유튜브·틱톡 재업로드 완료 — 유튜브는 12-02 업로드가 0%에서 21시간 멈춘 채 남아 있어 취소·삭제하고 새로 올려 11:40 공개(https://youtube.com/shorts/Ft0NIIATqWY, 첫 댓글 등록), 틱톡은 남은 초안 없이 새 업로드로 11:40 공개→콘텐츠 검토 통과(2단 댓글 등록). 유튜브 15편 조회 합 2,782·구독자 2명, 틱톡 14편 약 1,326 (12-03 11:45 조회값). 쿠팡 파트너스 90일(09.05~12.02) 클릭 32·구매 2건·47,810원·수익 1,435원, 최근 30일 클릭 26·구매 0. 스레드 14편·최근 30일 조회 74, 블로그 5편, 인스타 @kkulpick.log는 웹 사람 확인 화면으로 미확인. 네이버 쇼핑 커넥트·토스 쉐어링크는 인증 필요로 미확인."
  },
  "kpis": [
   {
    "id": "contents",
    "label": "발행한 콘텐츠",
-   "value": "60",
+   "value": "62",
    "unit": "건",
-   "sub": "블로그 5 · 스레드 14 · 숏폼 41 (12-03 15탄 게시: 유튜브·틱톡·스레드 · 14탄 유튜브 처리 중·틱톡 미게시)",
+   "sub": "블로그 5 · 스레드 14 · 숏폼 43 (12-03 14탄 유튜브·틱톡 재업로드·공개 완료)",
    "tone": "gold"
   },
   {
@@ -46,9 +46,9 @@
   {
    "id": "channel_views",
    "label": "공개 채널 누적 조회",
-   "value": "4,382",
+   "value": "4,449",
    "unit": "회",
-   "sub": "숏폼 4,279(쇼츠 2,747 · 틱톡 1,294 · 릴스 238은 12-02 값) · 스레드 74(30일) · 블로그 29(12-01 값·미확인)",
+   "sub": "숏폼 4,108(쇼츠 2,782 · 틱톡 약 1,326) · 릴스 238(12-02 값·미확인) · 스레드 74(30일) · 블로그 29(12-01 값·미확인) · 12-03 11:45 조회",
    "tone": "gold"
   }
  ],
@@ -115,7 +115,7 @@
   {
    "name": "유튜브 쇼츠",
    "state": "운영 중",
-   "detail": "14편 공개 · 구독자 2명 · 15탄 공개 게시(12-03, 첫 댓글 제휴 링크 등록) · 14탄(스팀다리미)은 업로드 완료 후 '곧 처리 시작됨'에서 멈춰 미게시",
+   "detail": "15편 공개 · 구독자 2명 · 14탄(스팀다리미) 12-03 11:40 재업로드→공개 전환(첫 댓글 등록) · 조회 합 2,782 (12-03 11:45)",
    "state_key": "ready"
   },
   {
@@ -133,7 +133,7 @@
   {
    "name": "틱톡",
    "state": "운영 중",
-   "detail": "13편 · 팔로워 2·좋아요 10 · 조회 합 1,294 (3탄 271·7탄 132·2탄 121·13탄 95·4탄 94·5·6탄 93·1탄 87·8탄 79·12탄 79·10탄 76·11탄 74·9탄 0) · 14탄 미게시",
+   "detail": "14편 · 팔로워 2·좋아요 10 · 조회 합 약 1,326 (3탄 271·7탄 132·13탄 95·4탄 94·5·6탄 93·2탄 121·1탄 83·8탄 79·12탄 79·10탄 76·11탄 74·15탄 36·9·14탄 0) · 14탄 12-03 11:40 공개·2단 댓글 등록",
    "state_key": "ready"
   },
   {
@@ -156,7 +156,7 @@
   },
   {
    "label": "숏폼 (쇼츠·릴스·틱톡)",
-   "value": 41,
+   "value": 43,
    "color": "#E8B33C"
   }
  ],
@@ -293,7 +293,7 @@
    "id": "shorts-3",
    "platform": "유튜브 쇼츠",
    "platform_key": "youtube",
-   "kind": "숏폼 · 조회 약 1.2천 · 좋아요 0",
+   "kind": "숏폼 · 조회 1,220 · 좋아요 0",
    "title": "쇼츠 ③ 택배·배달 현관 매트",
    "url": "https://youtube.com/shorts/THLWJrGJRxE"
   },
@@ -309,7 +309,7 @@
    "id": "shorts-5",
    "platform": "유튜브 쇼츠",
    "platform_key": "youtube",
-   "kind": "숏폼 · 조회 410 · 좋아요 0",
+   "kind": "숏폼 · 조회 413 · 좋아요 0",
    "title": "쇼츠 ⑤ 우주 무드등",
    "url": "https://youtube.com/shorts/0s6Z4-9mq-k"
   },
@@ -317,7 +317,7 @@
    "id": "shorts-6",
    "platform": "유튜브 쇼츠",
    "platform_key": "youtube",
-   "kind": "숏폼 · 조회 0 · 좋아요 0",
+   "kind": "숏폼 · 조회 1 · 좋아요 0",
    "title": "쇼츠 ⑥ 5면 발난로",
    "url": "https://youtube.com/shorts/pnTQwHssQ9I"
   },
@@ -509,7 +509,7 @@
    "id": "tiktok-8",
    "platform": "틱톡",
    "platform_key": "tiktok",
-   "kind": "숏폼 · 조회 78",
+   "kind": "숏폼 · 조회 79",
    "title": "틱톡 ⑧ 데비하우스 미니 제습기",
    "url": "https://www.tiktok.com/@kkulpicklog/video/7713734568192265493"
   },
@@ -533,7 +533,7 @@
    "id": "shorts-11",
    "platform": "유튜브 쇼츠",
    "platform_key": "youtube",
-   "kind": "숏폼 · 조회 217 · 좋아요 0",
+   "kind": "숏폼 · 조회 220 · 좋아요 0",
    "title": "쇼츠 ⑪ 미니 실링기",
    "url": "https://youtube.com/shorts/8b8c16R_HGk"
   },
@@ -541,7 +541,7 @@
    "id": "tiktok-10",
    "platform": "틱톡",
    "platform_key": "tiktok",
-   "kind": "숏폼 · 조회 75",
+   "kind": "숏폼 · 조회 76",
    "title": "틱톡 ⑩ 회오리 머그컵",
    "url": "https://www.tiktok.com/@kkulpicklog/video/7713971761879977236"
   },
@@ -549,7 +549,7 @@
    "id": "tiktok-11",
    "platform": "틱톡",
    "platform_key": "tiktok",
-   "kind": "숏폼 · 조회 72",
+   "kind": "숏폼 · 조회 74",
    "title": "틱톡 ⑪ 미니 실링기",
    "url": "https://www.tiktok.com/@kkulpicklog/video/7713972223018568981"
   },
@@ -573,7 +573,7 @@
    "id": "shorts-12",
    "platform": "유튜브 쇼츠",
    "platform_key": "youtube",
-   "kind": "숏폼 · 조회 251 · 좋아요 0",
+   "kind": "숏폼 · 조회 248 · 좋아요 0",
    "title": "쇼츠 ⑫ 차량용 무선 청소기",
    "url": "https://youtube.com/shorts/tYwdupPkcjI"
   },
@@ -581,7 +581,7 @@
    "id": "shorts-13",
    "platform": "유튜브 쇼츠",
    "platform_key": "youtube",
-   "kind": "숏폼 · 조회 8 · 좋아요 0",
+   "kind": "숏폼 · 조회 50 · 좋아요 0",
    "title": "쇼츠 ⑬ 자석 창문닦이",
    "url": "https://youtube.com/shorts/MpawRgCZvY4"
   },
@@ -589,7 +589,7 @@
    "id": "tiktok-12",
    "platform": "틱톡",
    "platform_key": "tiktok",
-   "kind": "숏폼 · 조회 77 · 댓글 2",
+   "kind": "숏폼 · 조회 79 · 댓글 2",
    "title": "틱톡 ⑫ 차량용 무선 청소기",
    "url": "https://www.tiktok.com/@kkulpicklog/video/7714108181944749332"
   },
@@ -597,7 +597,7 @@
    "id": "tiktok-13",
    "platform": "틱톡",
    "platform_key": "tiktok",
-   "kind": "숏폼 · 조회 84 · 댓글 2",
+   "kind": "숏폼 · 조회 95 · 댓글 2",
    "title": "틱톡 ⑬ 자석 창문닦이",
    "url": "https://www.tiktok.com/@kkulpicklog/video/7714108400589655348"
   },
@@ -618,6 +618,22 @@
    "url": "https://www.threads.com/@kkulpicklog/post/DgbQ3psn7wH"
   },
   {
+   "id": "youtube-14",
+   "platform": "유튜브 쇼츠",
+   "platform_key": "youtube",
+   "kind": "숏폼 · 공개 · 첫 댓글(제휴 링크) 등록",
+   "title": "쇼츠 ⑭ 셔츠 주름 스팀다리미",
+   "url": "https://youtube.com/shorts/Ft0NIIATqWY"
+  },
+  {
+   "id": "tiktok-14",
+   "platform": "틱톡",
+   "platform_key": "tiktok",
+   "kind": "숏폼 · 조회 0 · 댓글 2 (2단 댓글 등록)",
+   "title": "틱톡 ⑭ 셔츠 주름 스팀다리미",
+   "url": "https://www.tiktok.com/@kkulpicklog/video/7714902215583911189"
+  },
+  {
    "id": "youtube-15",
    "platform": "유튜브 쇼츠",
    "platform_key": "youtube",
@@ -629,7 +645,7 @@
    "id": "tiktok-15",
    "platform": "틱톡",
    "platform_key": "tiktok",
-   "kind": "숏폼 · 조회 0 · 댓글 2",
+   "kind": "숏폼 · 조회 36 · 댓글 2",
    "title": "틱톡 ⑮ 연말 홈파티 에어프라이어",
    "url": "https://www.tiktok.com/@kkulpicklog/video/7714848735657757973"
   },
